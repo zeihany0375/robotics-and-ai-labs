@@ -1,0 +1,14 @@
+MATLAB 25.2.0.3360999 (R2025b) Update 7
+L = 1
+Tf = 20
+Ts = 0.05
+c = 0.1
+g = 9.81
+mass = 1
+omega0 = 0
+theta0 = -0.1056525709090746
+E1 | max component error 4.68e-15 | counts (-2,0,+2) 131 102 107
+E2 | max component error 2.16e-15 | counts (-2,0,+2) 104 118 118
+E3 | max component error 2.11e-15 | counts (-2,0,+2) 120 107 113
+E4 | max component error 1.72e-15 | counts (-2,0,+2) 104 111 125
+E5 | max component error 2.61e-15 | counts (-2,0,+2) 128 111 101
