@@ -1,0 +1,8 @@
+/REPORT/
+/cache/
+*Report*.pdf
+*report*.pdf
+*.doc
+*.docx
+*.asv
+__pycache__/

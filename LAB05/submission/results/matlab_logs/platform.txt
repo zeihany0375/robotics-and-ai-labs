@@ -1,0 +1,52 @@
+MCT464    LAB 05    |    ACTOR AND CRITIC INSPECTION
+
+TD3   rl.agent.rlTD3Agent   |   Deterministic
+  Observation 19 -> 19 features, actions 7 in [-1,1]
+  Actor 19975   Each Q(s,a) 20097   Twin critics   Total 60169
+  Off-policy, Gaussian SD 0.10 to 0.02, clipped. Replay = 0
+
+SAC   rl.agent.rlSACAgent   |   Gaussian
+  Observation 19 -> 39 features, actions 7 in [-1,1]
+  Actor 79630   Each Q(s,a) 78081   Twin critics   Total 235792
+  Off-policy, Automatic entropy, initial 0.05, target -7. Replay = 0
+
+MCT464    LAB 05    |    UNTRAINED EPISODES
+
+TD3   Timeout   |   600 steps   |   30.00 s simulated
+  Completed 0 of 4    Return -96.6144    Wall 10.27 s
+  Minimum 6.997 cm   Final 7.060 cm
+
+SAC   Timeout   |   600 steps   |   30.00 s simulated
+  Completed 0 of 4    Return -95.6767    Wall 11.89 s
+  Minimum 5.801 cm   Final 11.524 cm
+
+25.2.0.3360999 (R2025b) Update 7
+Z:\matlab
+PCWIN64
+       Name: 'Reinforcement Learning Toolbox'
+    Version: '25.2'
+    Release: '(R2025b)'
+       Date: '28-Jul-2025'
+
+       Name: 'Robotics System Toolbox'
+    Version: '25.2'
+    Release: '(R2025b)'
+       Date: '28-Jul-2025'
+
+       Name: 'Deep Learning Toolbox'
+    Version: '25.2'
+    Release: '(R2025b)'
+       Date: '28-Jul-2025'
+
+       Name: 'Parallel Computing Toolbox'
+    Version: '25.2'
+    Release: '(R2025b)'
+       Date: '28-Jul-2025'
+
+License test MATLAB 1
+License test Robotics_System_Toolbox 1
+License test Neural_Network_Toolbox 1
+License test Distrib_Computing_Toolbox 1
+Detected GPU count 1. Both agents run on CPU.
+    {'matlab'}    {'neural_network_toolbox'}    {'reinforcement_learn_toolbox'}    {'robotics_system_toolbox'}
+

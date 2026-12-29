@@ -1,0 +1,168 @@
+MCT464    LAB 05    |    MEASURED TRAINING
+
+TD3    COMPLETE    measured environment steps = 20000
+  Learning calls 19488   Completed episodes 33   Wins 0
+  Timeouts 31   Unsafe 2   Partial steps 401
+  10 checkpoints saved   Training time 1141.55 s
+
+SAC    COMPLETE    measured environment steps = 20000
+  Learning calls 19488   Completed episodes 182   Wins 158
+  Timeouts 1   Unsafe 23   Partial steps 43
+  10 checkpoints saved   Training time 1781.19 s
+
+    Agent    Through    FractionInTolerance    Mean_cm    PeakDwell    Entries    Clips    MeanAbs_rad    MaxAbs_rad
+    _____    _______    ___________________    _______    _________    _______    _____    ___________    __________
+
+    "SAC"      5000           0.3706           4.4238        10          199        0       0.0053488     0.0099957 
+    "SAC"     10000           0.4542           4.0423        10          238        0       0.0059014     0.0099953 
+    "SAC"     15000           0.4376           6.7115        10          223        0       0.0065099     0.0099996 
+    "SAC"     20000           0.1368           20.995        10           70        0       0.0067177     0.0099998 
+
+SAC first 4 completed returns, last 4 completed returns
+    Episode    EndStep    Length    Return      Error      Waypoints         Reason          PerStep     Success    Timeout    Safety
+    _______    _______    ______    _______    ________    _________    ________________    _________    _______    _______    ______
+
+        1         600      600      -93.635     0.18241        1        "Timeout"            -0.15606     false      true      false 
+        2        1189      589      -99.341    0.023559        2        "Self-collision"     -0.16866     false      false     true  
+        3        1494      305      -12.352    0.009711        4        "Success"           -0.040498     true       false     false 
+        4        1732      238      -6.6601     0.01381        4        "Success"           -0.027984     true       false     false 
+      179       19742       74       7.3743    0.011678        4        "Success"            0.099653     true       false     false 
+      180       19812       70       7.9203    0.014923        4        "Success"             0.11315     true       false     false 
+      181       19888       76       6.8372    0.010899        4        "Success"            0.089963     true       false     false 
+      182       19957       69       7.8237     0.01117        4        "Success"             0.11339     true       false     false 
+
+TD3 | raw returns, duration correlation: 0.4802
+            Reason             GroupCount    mean_Length    mean_Return    mean_PerStep    mean_Error    mean_Waypoints
+    _______________________    __________    ___________    ___________    ____________    __________    ______________
+
+    "Joint limit violation"         1            499          -84.957        -0.17026        0.21465              2    
+    "Self-collision"                1            500          -74.566        -0.14913        0.44647              0    
+    "Timeout"                      31            600          -35.111       -0.058519       0.058476        0.19355    
+
+SAC | raw returns, duration correlation: -0.9422
+            Reason             GroupCount    mean_Length    mean_Return    mean_PerStep    mean_Error    mean_Waypoints
+    _______________________    __________    ___________    ___________    ____________    __________    ______________
+
+    "Joint limit violation"         9          337.33         -67.639        -0.20768         0.5457              2    
+    "Self-collision"                9          272.22         -56.477        -0.21539        0.29439         2.4444    
+    "Success"                     158          80.911           6.817        0.092975      0.0087831              4    
+    "Timeout"                       1             600         -93.635        -0.15606        0.18241              1    
+    "Uncertified motion"            5           217.4         -50.327        -0.23254         0.2555              2    
+
+    Agent    Start     End     Episodes    Wins    Timeout    Unsafe    Return     ReturnSD    Length    MeanEpisodeRate    RewardPerStep    Final_cm    AllSteps_cm      WP      MeanAbsAction
+    _____    _____    _____    ________    ____    _______    ______    _______    ________    ______    _______________    _____________    ________    ___________    ______    _____________
+
+    "TD3"        1     5000        8         0        7          1       -70.15     17.857     587.38         -0.1205          -0.11694       19.171       10.848            1       0.14201   
+    "TD3"     5001    10000        8         0        8          0      -28.958     8.6742        600       -0.048263         -0.045749       2.1779       2.3627            0       0.14053   
+    "TD3"    10001    15000        9         0        9          0      -24.059    0.89671        600       -0.040099         -0.039855       1.9883       2.0833            0       0.15096   
+    "TD3"    15001    20000        8         0        7          1      -29.823     18.085      587.5       -0.052812          -0.05012       7.3374       3.4561            0       0.18173   
+    "SAC"        1     5000       44        42        1          1       1.3075     21.911     112.45        0.071287          0.011959       1.4784       4.4238       3.8864       0.53497   
+    "SAC"     5001    10000       57        54        0          3       4.1749     12.368     87.035        0.075903          0.047078       2.1875       4.0423       3.9474       0.59056   
+    "SAC"    10001    15000       56        53        0          3       3.6309     16.525     89.357        0.090847          0.037597       4.1262       6.7115       3.9464       0.65143   
+    "SAC"    15001    20000       25         9        0         16      -35.363     33.307     201.76        -0.11948          -0.17312       24.802       20.995         2.64       0.67402   
+
+    "Training measure"         "TD3"         "SAC"     
+    "Environment steps"        "20000"       "20000"   
+    "Update calls"             "19488"       "19488"   
+    "Complete episodes"        "33"          "182"     
+    "Budget cut (steps)"       "401"         "43"      
+    "Successes"                "0"           "158"     
+    "Safety / timeout"         "2 / 31"      "23 / 1"  
+    "Mean return"              "-37.817"     "-2.117"  
+    "Mean length"              "593.909"     "109.654" 
+    "Mean final error (cm)"    "7.497"       "5.719"   
+    "Mean WP held"             "0.242"       "3.753"   
+    "Training time (s)"        "1141.551"    "1781.189"
+
+results/supplementary/TD3_fresh TD3 600 steps, Timeout, 0 WP, return -85.72493 error 0.06303m, 21.40s wall
+results/supplementary/TD3_20000 TD3 600 steps, Timeout, 0 WP, return -24.00007 error 0.02105m, 12.70s wall
+[Warning: Vectorized content might take a long time to create, or it might contain unexpected results. Set 'ContentType' to 'image' for better performance. <a
+href="matlab:warning('off', 'MATLAB:print:ContentTypeImageSuggested')">Click here</a> to not see this message again.] 
+results/supplementary/SAC_fresh SAC 600 steps, Timeout, 0 WP, return -59.11049 error 0.04339m, 15.67s wall
+results/supplementary/SAC_20000 SAC 69 steps, Success, 4 WP, return 7.99732 error 0.00812m, 1.67s wall
+[Warning: Vectorized content might take a long time to create, or it might contain unexpected results. Set 'ContentType' to 'image' for better performance. <a
+href="matlab:warning('off', 'MATLAB:print:ContentTypeImageSuggested')">Click here</a> to not see this message again.] 
+TD3 checkpoint 2000: replay 2000, updates 1488, actor/Q1/Q2 change 6.02289 10.3353 10.5143
+TD3 checkpoint 4000: replay 4000, updates 3488, actor/Q1/Q2 change 5.15779 3.70795 3.47711
+TD3 checkpoint 6000: replay 6000, updates 5488, actor/Q1/Q2 change 4.55803 2.3389 2.32992
+TD3 checkpoint 8000: replay 8000, updates 7488, actor/Q1/Q2 change 3.72466 1.60604 1.58687
+TD3 checkpoint 10000: replay 10000, updates 9488, actor/Q1/Q2 change 3.00733 1.35125 1.3785
+TD3 checkpoint 12000: replay 12000, updates 11488, actor/Q1/Q2 change 2.05134 1.09276 1.12853
+TD3 checkpoint 14000: replay 14000, updates 13488, actor/Q1/Q2 change 2.48182 1.02766 1.05809
+TD3 checkpoint 16000: replay 16000, updates 15488, actor/Q1/Q2 change 1.86837 0.91495 0.898428
+TD3 checkpoint 18000: replay 18000, updates 17488, actor/Q1/Q2 change 1.96586 0.911126 0.926109
+TD3 checkpoint 20000: replay 20000, updates 19488, actor/Q1/Q2 change 1.70953 1.01564 0.975929
+PASS TD3: 20000 steps, 33 completed, 401 partial, 0 clipped elements, 1141.551s wall
+    ExperienceBuffer: 1
+           Optimizer: 1
+         PolicyState: 1
+              Target: 1
+
+SAC checkpoint 2000: replay 2000, updates 1488, actor/Q1/Q2 change 12.6319 17.5569 17.6439
+SAC checkpoint 4000: replay 4000, updates 3488, actor/Q1/Q2 change 8.92623 9.3601 9.81439
+SAC checkpoint 6000: replay 6000, updates 5488, actor/Q1/Q2 change 8.13629 7.11951 6.67901
+SAC checkpoint 8000: replay 8000, updates 7488, actor/Q1/Q2 change 7.09573 5.85044 5.84231
+SAC checkpoint 10000: replay 10000, updates 9488, actor/Q1/Q2 change 7.18671 4.98218 5.29426
+SAC checkpoint 12000: replay 12000, updates 11488, actor/Q1/Q2 change 6.4135 5.43997 5.30937
+SAC checkpoint 14000: replay 14000, updates 13488, actor/Q1/Q2 change 6.54079 5.25159 5.37207
+SAC checkpoint 16000: replay 16000, updates 15488, actor/Q1/Q2 change 7.91222 6.43429 6.28309
+SAC checkpoint 18000: replay 18000, updates 17488, actor/Q1/Q2 change 7.73718 7.06833 7.17005
+SAC checkpoint 20000: replay 20000, updates 19488, actor/Q1/Q2 change 8.03978 7.49014 7.71973
+PASS SAC: 20000 steps, 182 completed, 43 partial, 0 clipped elements, 1781.189s wall
+    ExperienceBuffer: 1
+           Optimizer: 1
+         PolicyState: 1
+              Target: 1
+
+FIG verified Monitor_SAC_00100.fig
+FIG verified Monitor_SAC_05000.fig
+FIG verified Monitor_SAC_10000.fig
+FIG verified Monitor_SAC_15000.fig
+FIG verified Monitor_SAC_20000.fig
+FIG verified Monitor_TD3_00100.fig
+FIG verified Monitor_TD3_05000.fig
+FIG verified Monitor_TD3_10000.fig
+FIG verified Monitor_TD3_15000.fig
+FIG verified Monitor_TD3_20000.fig
+FIG verified SAC_Error.fig
+FIG verified SAC_Paths.fig
+FIG verified SAC_Trained_Robot.fig
+FIG verified T1_01_TD3_Agent_Construction.fig
+FIG verified T1_02_SAC_Agent_Construction.fig
+FIG verified T1_03_Environment_Specifications.fig
+FIG verified T1_04_Parameter_Counts.fig
+FIG verified T1_05_Architecture_Comparison.fig
+FIG verified T2_01_TD3_Actor.fig
+FIG verified T2_02_TD3_Critic.fig
+FIG verified T2_03_SAC_Actor.fig
+FIG verified T2_04_SAC_Critic.fig
+FIG verified T3_01_Initial_Robot_Configuration.fig
+FIG verified T3_02_Initial_Waypoints.fig
+FIG verified T3_03_TD3_Untrained_Actions.fig
+FIG verified T3_04_TD3_Untrained_Position_Error.fig
+FIG verified T3_05_TD3_Untrained_Trajectory.fig
+FIG verified T3_06_TD3_Final_Robot_Configuration.fig
+FIG verified T3_07_SAC_Untrained_Actions.fig
+FIG verified T3_08_SAC_Untrained_Position_Error.fig
+FIG verified T3_09_SAC_Untrained_Trajectory.fig
+FIG verified T3_10_SAC_Final_Robot_Configuration.fig
+FIG verified T3_11_Untrained_Results_Comparison.fig
+FIG verified T3_12_TD3_Applied_Increments.fig
+FIG verified T3_13_SAC_Applied_Increments.fig
+FIG verified T4_01_TD3_Learning_Curve.fig
+FIG verified T4_02_SAC_Learning_Curve.fig
+FIG verified T4_03_Combined_Average_Episode_Reward.fig
+FIG verified T4_04_Episode_Length_Comparison.fig
+FIG verified T4_05_Success_Rate_Comparison.fig
+FIG verified T4_06_Reward_Per_Step_Comparison.fig
+FIG verified T4_07_Position_Error_Comparison.fig
+FIG verified T4_08_Waypoint_Completion_Comparison.fig
+FIG verified T4_09_Termination_Reason_Comparison.fig
+FIG verified T4_10_Final_Training_Statistics.fig
+FIG verified TD3_Error.fig
+FIG verified TD3_Paths.fig
+FIG verified TD3_Trained_Robot.fig
+Video SAC_Trained.mp4 1.60 s
+Video SAC_Untrained.mp4 12.20 s
+Video TD3_Trained.mp4 12.20 s
+Video TD3_Untrained.mp4 12.20 s

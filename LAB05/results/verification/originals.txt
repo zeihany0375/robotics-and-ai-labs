@@ -1,0 +1,1 @@
+PASS: original locations, captured hashes and unchanged copies agree for 61 manifest rows.

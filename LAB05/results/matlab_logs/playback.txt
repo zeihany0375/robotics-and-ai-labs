@@ -1,0 +1,16 @@
+[Warning: The video's width and height has been padded to be a multiple of two as required by the H.264 codec.] 
+[Warning: The video's width and height has been padded to be a multiple of two as required by the H.264 codec.] 
+[Warning: The video's width and height has been padded to be a multiple of two as required by the H.264 codec.] 
+[Warning: The video's width and height has been padded to be a multiple of two as required by the H.264 codec.] 
+SAC_Trained.mp4
+    3.8000
+
+SAC_Untrained.mp4
+   30.2000
+
+TD3_Trained.mp4
+   30.2000
+
+TD3_Untrained.mp4
+   30.2000
+

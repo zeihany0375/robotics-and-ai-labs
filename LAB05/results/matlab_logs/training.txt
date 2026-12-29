@@ -1,0 +1,630 @@
+TD3 100/20000 ep=1 len=100 return=-16.678 avg10=NaN WP=0 wins=NaN% unsafe=0 timeout=0 updates=0 elapsed=1.7 ETA=342.1s 
+TD3 200/20000 ep=1 len=200 return=-33.937 avg10=NaN WP=0 wins=NaN% unsafe=0 timeout=0 updates=0 elapsed=31.4 ETA=3110.2s 
+TD3 300/20000 ep=1 len=300 return=-50.505 avg10=NaN WP=0 wins=NaN% unsafe=0 timeout=0 updates=0 elapsed=33.1 ETA=2175.1s 
+TD3 400/20000 ep=1 len=400 return=-63.419 avg10=NaN WP=0 wins=NaN% unsafe=0 timeout=0 updates=0 elapsed=34.8 ETA=1702.9s 
+TD3 500/20000 ep=1 len=500 return=-73.984 avg10=NaN WP=0 wins=NaN% unsafe=0 timeout=0 updates=0 elapsed=36.7 ETA=1429.5s 
+TD3 600/20000 ep=1 len=600 return=-82.129 avg10=-82.129 WP=0 wins=0.00% unsafe=0 timeout=1 updates=88 elapsed=43.1 ETA=1392.8s Timeout
+TD3 700/20000 ep=2 len=100 return=-11.237 avg10=-82.129 WP=0 wins=0.00% unsafe=0 timeout=1 updates=188 elapsed=48.2 ETA=1328.9s 
+TD3 800/20000 ep=2 len=200 return=-18.023 avg10=-82.129 WP=0 wins=0.00% unsafe=0 timeout=1 updates=288 elapsed=52.6 ETA=1263.3s 
+TD3 900/20000 ep=2 len=300 return=-32.102 avg10=-82.129 WP=0 wins=0.00% unsafe=0 timeout=1 updates=388 elapsed=58.6 ETA=1243.7s 
+TD3 1000/20000 ep=2 len=400 return=-49.918 avg10=-82.129 WP=0 wins=0.00% unsafe=0 timeout=1 updates=488 elapsed=65.3 ETA=1240.9s 
+TD3 1100/20000 ep=2 len=500 return=-65.901 avg10=-82.129 WP=0 wins=0.00% unsafe=0 timeout=1 updates=588 elapsed=73.7 ETA=1265.7s 
+TD3 1200/20000 ep=2 len=600 return=-75.750 avg10=-78.940 WP=0 wins=0.00% unsafe=0 timeout=2 updates=688 elapsed=79.6 ETA=1247.4s Timeout
+TD3 1300/20000 ep=3 len=100 return=-12.525 avg10=-78.940 WP=0 wins=0.00% unsafe=0 timeout=2 updates=788 elapsed=84.7 ETA=1218.9s 
+TD3 1400/20000 ep=3 len=200 return=-29.861 avg10=-78.940 WP=0 wins=0.00% unsafe=0 timeout=2 updates=888 elapsed=90.7 ETA=1205.5s 
+TD3 1500/20000 ep=3 len=300 return=-45.182 avg10=-78.940 WP=0 wins=0.00% unsafe=0 timeout=2 updates=988 elapsed=95.7 ETA=1180.0s 
+TD3 1600/20000 ep=3 len=400 return=-59.556 avg10=-78.940 WP=0 wins=0.00% unsafe=0 timeout=2 updates=1088 elapsed=101.4 ETA=1165.7s 
+TD3 1700/20000 ep=3 len=500 return=-73.298 avg10=-78.940 WP=0 wins=0.00% unsafe=0 timeout=2 updates=1188 elapsed=106.1 ETA=1142.6s 
+TD3 1800/20000 ep=3 len=600 return=-81.290 avg10=-79.723 WP=0 wins=0.00% unsafe=0 timeout=3 updates=1288 elapsed=111.3 ETA=1125.1s Timeout
+TD3 1900/20000 ep=4 len=100 return=-9.835 avg10=-79.723 WP=1 wins=0.00% unsafe=0 timeout=3 updates=1388 elapsed=117.3 ETA=1117.8s 
+TD3 2000/20000 ep=4 len=200 return=-17.724 avg10=-79.723 WP=2 wins=0.00% unsafe=0 timeout=3 updates=1488 elapsed=121.9 ETA=1097.2s 
+Saved results/checkpoints/TD3_02000.mat
+TD3 2100/20000 ep=4 len=300 return=-23.047 avg10=-79.723 WP=3 wins=0.00% unsafe=0 timeout=3 updates=1588 elapsed=131.3 ETA=1118.8s 
+TD3 2200/20000 ep=4 len=400 return=-30.694 avg10=-79.723 WP=3 wins=0.00% unsafe=0 timeout=3 updates=1688 elapsed=137.7 ETA=1114.4s 
+TD3 2300/20000 ep=4 len=500 return=-43.443 avg10=-79.723 WP=3 wins=0.00% unsafe=0 timeout=3 updates=1788 elapsed=143.9 ETA=1107.7s 
+TD3 2400/20000 ep=4 len=600 return=-60.884 avg10=-75.013 WP=3 wins=0.00% unsafe=0 timeout=4 updates=1888 elapsed=151.1 ETA=1108.1s Timeout
+TD3 2500/20000 ep=5 len=100 return=-7.747 avg10=-75.013 WP=1 wins=0.00% unsafe=0 timeout=4 updates=1988 elapsed=157.2 ETA=1100.5s 
+TD3 2600/20000 ep=5 len=200 return=-17.379 avg10=-75.013 WP=1 wins=0.00% unsafe=0 timeout=4 updates=2088 elapsed=163.6 ETA=1095.0s 
+TD3 2700/20000 ep=5 len=300 return=-30.543 avg10=-75.013 WP=1 wins=0.00% unsafe=0 timeout=4 updates=2188 elapsed=170.0 ETA=1089.4s 
+TD3 2800/20000 ep=5 len=400 return=-43.725 avg10=-75.013 WP=1 wins=0.00% unsafe=0 timeout=4 updates=2288 elapsed=176.1 ETA=1081.7s 
+TD3 2900/20000 ep=5 len=500 return=-57.708 avg10=-75.013 WP=1 wins=0.00% unsafe=0 timeout=4 updates=2388 elapsed=182.7 ETA=1077.0s 
+TD3 3000/20000 ep=5 len=600 return=-73.537 avg10=-74.718 WP=1 wins=0.00% unsafe=0 timeout=5 updates=2488 elapsed=189.5 ETA=1074.0s Timeout
+TD3 3100/20000 ep=6 len=100 return=-4.571 avg10=-74.718 WP=2 wins=0.00% unsafe=0 timeout=5 updates=2588 elapsed=197.0 ETA=1073.9s 
+TD3 3200/20000 ep=6 len=200 return=-11.695 avg10=-74.718 WP=2 wins=0.00% unsafe=0 timeout=5 updates=2688 elapsed=202.9 ETA=1065.3s 
+TD3 3300/20000 ep=6 len=300 return=-22.220 avg10=-74.718 WP=2 wins=0.00% unsafe=0 timeout=5 updates=2788 elapsed=209.6 ETA=1060.8s 
+TD3 3400/20000 ep=6 len=400 return=-37.497 avg10=-74.718 WP=2 wins=0.00% unsafe=0 timeout=5 updates=2888 elapsed=214.5 ETA=1047.3s 
+TD3 3500/20000 ep=6 len=500 return=-55.842 avg10=-74.718 WP=2 wins=0.00% unsafe=0 timeout=5 updates=2988 elapsed=220.2 ETA=1038.2s 
+TD3 3600/20000 ep=6 len=600 return=-72.630 avg10=-74.370 WP=2 wins=0.00% unsafe=0 timeout=6 updates=3088 elapsed=227.5 ETA=1036.5s Timeout
+TD3 3700/20000 ep=7 len=100 return=-3.958 avg10=-74.370 WP=2 wins=0.00% unsafe=0 timeout=6 updates=3188 elapsed=233.7 ETA=1029.7s 
+TD3 3800/20000 ep=7 len=200 return=-11.023 avg10=-74.370 WP=2 wins=0.00% unsafe=0 timeout=6 updates=3288 elapsed=239.4 ETA=1020.6s 
+TD3 3900/20000 ep=7 len=300 return=-28.689 avg10=-74.370 WP=2 wins=0.00% unsafe=0 timeout=6 updates=3388 elapsed=245.9 ETA=1015.1s 
+TD3 4000/20000 ep=7 len=400 return=-46.777 avg10=-74.370 WP=2 wins=0.00% unsafe=0 timeout=6 updates=3488 elapsed=251.4 ETA=1005.7s 
+Saved results/checkpoints/TD3_04000.mat
+TD3 4099/20000 ep=7 len=499 return=-84.957 avg10=-75.883 WP=2 wins=0.00% unsafe=1 timeout=6 updates=3587 elapsed=260.4 ETA=1010.1s Joint limit violation
+TD3 4100/20000 ep=8 len=1 return=-0.098 avg10=-75.883 WP=0 wins=0.00% unsafe=1 timeout=6 updates=3588 elapsed=260.5 ETA=1010.3s 
+TD3 4200/20000 ep=8 len=101 return=-3.477 avg10=-75.883 WP=0 wins=0.00% unsafe=1 timeout=6 updates=3688 elapsed=266.4 ETA=1002.1s 
+TD3 4300/20000 ep=8 len=201 return=-8.171 avg10=-75.883 WP=0 wins=0.00% unsafe=1 timeout=6 updates=3788 elapsed=273.0 ETA=996.8s 
+TD3 4400/20000 ep=8 len=301 return=-13.148 avg10=-75.883 WP=0 wins=0.00% unsafe=1 timeout=6 updates=3888 elapsed=280.8 ETA=995.7s 
+TD3 4500/20000 ep=8 len=401 return=-18.317 avg10=-75.883 WP=0 wins=0.00% unsafe=1 timeout=6 updates=3988 elapsed=288.2 ETA=992.8s 
+TD3 4600/20000 ep=8 len=501 return=-24.646 avg10=-75.883 WP=0 wins=0.00% unsafe=1 timeout=6 updates=4088 elapsed=296.2 ETA=991.6s 
+TD3 4699/20000 ep=8 len=600 return=-30.020 avg10=-70.150 WP=0 wins=0.00% unsafe=1 timeout=7 updates=4187 elapsed=303.2 ETA=987.2s Timeout
+TD3 4700/20000 ep=9 len=1 return=-0.070 avg10=-70.150 WP=0 wins=0.00% unsafe=1 timeout=7 updates=4188 elapsed=303.3 ETA=987.3s 
+TD3 4800/20000 ep=9 len=101 return=-6.171 avg10=-70.150 WP=0 wins=0.00% unsafe=1 timeout=7 updates=4288 elapsed=309.1 ETA=978.9s 
+TD3 4900/20000 ep=9 len=201 return=-14.416 avg10=-70.150 WP=0 wins=0.00% unsafe=1 timeout=7 updates=4388 elapsed=313.6 ETA=966.4s 
+TD3 5000/20000 ep=9 len=301 return=-23.511 avg10=-70.150 WP=0 wins=0.00% unsafe=1 timeout=7 updates=4488 elapsed=318.1 ETA=954.4s 
+TD3 5100/20000 ep=9 len=401 return=-33.415 avg10=-70.150 WP=0 wins=0.00% unsafe=1 timeout=7 updates=4588 elapsed=326.1 ETA=952.9s 
+TD3 5200/20000 ep=9 len=501 return=-40.959 avg10=-70.150 WP=0 wins=0.00% unsafe=1 timeout=7 updates=4688 elapsed=332.6 ETA=946.7s 
+TD3 5299/20000 ep=9 len=600 return=-45.421 avg10=-67.402 WP=0 wins=0.00% unsafe=1 timeout=8 updates=4787 elapsed=337.5 ETA=936.2s Timeout
+TD3 5300/20000 ep=10 len=1 return=-0.073 avg10=-67.402 WP=0 wins=0.00% unsafe=1 timeout=8 updates=4788 elapsed=337.6 ETA=936.2s 
+TD3 5400/20000 ep=10 len=101 return=-3.607 avg10=-67.402 WP=0 wins=0.00% unsafe=1 timeout=8 updates=4888 elapsed=343.1 ETA=927.6s 
+TD3 5500/20000 ep=10 len=201 return=-8.163 avg10=-67.402 WP=0 wins=0.00% unsafe=1 timeout=8 updates=4988 elapsed=349.0 ETA=920.0s 
+TD3 5600/20000 ep=10 len=301 return=-13.272 avg10=-67.402 WP=0 wins=0.00% unsafe=1 timeout=8 updates=5088 elapsed=354.8 ETA=912.4s 
+TD3 5700/20000 ep=10 len=401 return=-18.591 avg10=-67.402 WP=0 wins=0.00% unsafe=1 timeout=8 updates=5188 elapsed=359.2 ETA=901.1s 
+TD3 5800/20000 ep=10 len=501 return=-23.282 avg10=-67.402 WP=0 wins=0.00% unsafe=1 timeout=8 updates=5288 elapsed=364.1 ETA=891.4s 
+TD3 5899/20000 ep=10 len=600 return=-27.079 avg10=-63.370 WP=0 wins=0.00% unsafe=1 timeout=9 updates=5387 elapsed=369.2 ETA=882.5s Timeout
+TD3 5900/20000 ep=11 len=1 return=-0.090 avg10=-63.370 WP=0 wins=0.00% unsafe=1 timeout=9 updates=5388 elapsed=369.2 ETA=882.4s 
+TD3 6000/20000 ep=11 len=101 return=-3.984 avg10=-63.370 WP=0 wins=0.00% unsafe=1 timeout=9 updates=5488 elapsed=374.4 ETA=873.5s 
+Saved results/checkpoints/TD3_06000.mat
+TD3 6100/20000 ep=11 len=201 return=-11.177 avg10=-63.370 WP=0 wins=0.00% unsafe=1 timeout=9 updates=5588 elapsed=382.6 ETA=871.9s 
+TD3 6200/20000 ep=11 len=301 return=-20.015 avg10=-63.370 WP=0 wins=0.00% unsafe=1 timeout=9 updates=5688 elapsed=387.0 ETA=861.3s 
+TD3 6300/20000 ep=11 len=401 return=-28.203 avg10=-63.370 WP=0 wins=0.00% unsafe=1 timeout=9 updates=5788 elapsed=391.7 ETA=851.9s 
+TD3 6400/20000 ep=11 len=501 return=-34.875 avg10=-63.370 WP=0 wins=0.00% unsafe=1 timeout=9 updates=5888 elapsed=396.5 ETA=842.6s 
+TD3 6499/20000 ep=11 len=600 return=-39.950 avg10=-59.152 WP=0 wins=0.00% unsafe=1 timeout=10 updates=5987 elapsed=401.1 ETA=833.3s Timeout
+TD3 6500/20000 ep=12 len=1 return=-0.078 avg10=-59.152 WP=0 wins=0.00% unsafe=1 timeout=10 updates=5988 elapsed=401.2 ETA=833.3s 
+TD3 6600/20000 ep=12 len=101 return=-3.590 avg10=-59.152 WP=0 wins=0.00% unsafe=1 timeout=10 updates=6088 elapsed=405.4 ETA=823.2s 
+TD3 6700/20000 ep=12 len=201 return=-7.976 avg10=-59.152 WP=0 wins=0.00% unsafe=1 timeout=10 updates=6188 elapsed=410.3 ETA=814.5s 
+TD3 6800/20000 ep=12 len=301 return=-11.934 avg10=-59.152 WP=0 wins=0.00% unsafe=1 timeout=10 updates=6288 elapsed=414.8 ETA=805.2s 
+TD3 6900/20000 ep=12 len=401 return=-15.933 avg10=-59.152 WP=0 wins=0.00% unsafe=1 timeout=10 updates=6388 elapsed=420.2 ETA=797.9s 
+TD3 7000/20000 ep=12 len=501 return=-20.286 avg10=-59.152 WP=0 wins=0.00% unsafe=1 timeout=10 updates=6488 elapsed=424.8 ETA=788.9s 
+TD3 7099/20000 ep=12 len=600 return=-24.137 avg10=-53.991 WP=0 wins=0.00% unsafe=1 timeout=11 updates=6587 elapsed=429.5 ETA=780.4s Timeout
+TD3 7100/20000 ep=13 len=1 return=-0.111 avg10=-53.991 WP=0 wins=0.00% unsafe=1 timeout=11 updates=6588 elapsed=429.5 ETA=780.4s 
+TD3 7200/20000 ep=13 len=101 return=-3.876 avg10=-53.991 WP=0 wins=0.00% unsafe=1 timeout=11 updates=6688 elapsed=434.5 ETA=772.4s 
+TD3 7300/20000 ep=13 len=201 return=-7.904 avg10=-53.991 WP=0 wins=0.00% unsafe=1 timeout=11 updates=6788 elapsed=440.6 ETA=766.6s 
+TD3 7400/20000 ep=13 len=301 return=-12.046 avg10=-53.991 WP=0 wins=0.00% unsafe=1 timeout=11 updates=6888 elapsed=445.9 ETA=759.2s 
+TD3 7500/20000 ep=13 len=401 return=-16.340 avg10=-53.991 WP=0 wins=0.00% unsafe=1 timeout=11 updates=6988 elapsed=451.1 ETA=751.8s 
+TD3 7600/20000 ep=13 len=501 return=-20.238 avg10=-53.991 WP=0 wins=0.00% unsafe=1 timeout=11 updates=7088 elapsed=455.8 ETA=743.7s 
+TD3 7699/20000 ep=13 len=600 return=-24.124 avg10=-48.274 WP=0 wins=0.00% unsafe=1 timeout=12 updates=7187 elapsed=460.9 ETA=736.3s Timeout
+TD3 7700/20000 ep=14 len=1 return=-0.106 avg10=-48.274 WP=0 wins=0.00% unsafe=1 timeout=12 updates=7188 elapsed=460.9 ETA=736.3s 
+TD3 7800/20000 ep=14 len=101 return=-3.571 avg10=-48.274 WP=0 wins=0.00% unsafe=1 timeout=12 updates=7288 elapsed=466.9 ETA=730.3s 
+TD3 7900/20000 ep=14 len=201 return=-7.928 avg10=-48.274 WP=0 wins=0.00% unsafe=1 timeout=12 updates=7388 elapsed=472.0 ETA=722.9s 
+TD3 8000/20000 ep=14 len=301 return=-11.771 avg10=-48.274 WP=0 wins=0.00% unsafe=1 timeout=12 updates=7488 elapsed=476.9 ETA=715.4s 
+Saved results/checkpoints/TD3_08000.mat
+TD3 8100/20000 ep=14 len=401 return=-15.896 avg10=-48.274 WP=0 wins=0.00% unsafe=1 timeout=12 updates=7588 elapsed=486.8 ETA=715.1s 
+TD3 8200/20000 ep=14 len=501 return=-20.008 avg10=-48.274 WP=0 wins=0.00% unsafe=1 timeout=12 updates=7688 elapsed=492.0 ETA=708.0s 
+TD3 8299/20000 ep=14 len=600 return=-23.943 avg10=-44.580 WP=0 wins=0.00% unsafe=1 timeout=13 updates=7787 elapsed=496.3 ETA=699.8s Timeout
+TD3 8300/20000 ep=15 len=1 return=-0.093 avg10=-44.580 WP=0 wins=0.00% unsafe=1 timeout=13 updates=7788 elapsed=496.4 ETA=699.7s 
+TD3 8400/20000 ep=15 len=101 return=-3.365 avg10=-44.580 WP=0 wins=0.00% unsafe=1 timeout=13 updates=7888 elapsed=501.1 ETA=692.0s 
+TD3 8500/20000 ep=15 len=201 return=-7.482 avg10=-44.580 WP=0 wins=0.00% unsafe=1 timeout=13 updates=7988 elapsed=505.9 ETA=684.5s 
+TD3 8600/20000 ep=15 len=301 return=-11.362 avg10=-44.580 WP=0 wins=0.00% unsafe=1 timeout=13 updates=8088 elapsed=510.7 ETA=677.0s 
+TD3 8700/20000 ep=15 len=401 return=-15.421 avg10=-44.580 WP=0 wins=0.00% unsafe=1 timeout=13 updates=8188 elapsed=514.8 ETA=668.6s 
+TD3 8800/20000 ep=15 len=501 return=-19.512 avg10=-44.580 WP=0 wins=0.00% unsafe=1 timeout=13 updates=8288 elapsed=519.1 ETA=660.6s 
+TD3 8899/20000 ep=15 len=600 return=-23.361 avg10=-39.562 WP=0 wins=0.00% unsafe=1 timeout=14 updates=8387 elapsed=524.7 ETA=654.5s Timeout
+TD3 8900/20000 ep=16 len=1 return=-0.086 avg10=-39.562 WP=0 wins=0.00% unsafe=1 timeout=14 updates=8388 elapsed=524.8 ETA=654.5s 
+TD3 9000/20000 ep=16 len=101 return=-3.674 avg10=-39.562 WP=0 wins=0.00% unsafe=1 timeout=14 updates=8488 elapsed=531.1 ETA=649.2s 
+TD3 9100/20000 ep=16 len=201 return=-7.509 avg10=-39.562 WP=0 wins=0.00% unsafe=1 timeout=14 updates=8588 elapsed=536.0 ETA=642.0s 
+TD3 9200/20000 ep=16 len=301 return=-11.916 avg10=-39.562 WP=0 wins=0.00% unsafe=1 timeout=14 updates=8688 elapsed=541.1 ETA=635.2s 
+TD3 9300/20000 ep=16 len=401 return=-15.698 avg10=-39.562 WP=0 wins=0.00% unsafe=1 timeout=14 updates=8788 elapsed=545.7 ETA=627.8s 
+TD3 9400/20000 ep=16 len=501 return=-19.851 avg10=-39.562 WP=0 wins=0.00% unsafe=1 timeout=14 updates=8888 elapsed=552.0 ETA=622.5s 
+TD3 9499/20000 ep=16 len=600 return=-23.646 avg10=-34.664 WP=0 wins=0.00% unsafe=1 timeout=15 updates=8987 elapsed=557.3 ETA=616.1s Timeout
+TD3 9500/20000 ep=17 len=1 return=-0.092 avg10=-34.664 WP=0 wins=0.00% unsafe=1 timeout=15 updates=8988 elapsed=557.4 ETA=616.0s 
+TD3 9600/20000 ep=17 len=101 return=-3.736 avg10=-34.664 WP=0 wins=0.00% unsafe=1 timeout=15 updates=9088 elapsed=563.6 ETA=610.5s 
+TD3 9700/20000 ep=17 len=201 return=-7.971 avg10=-34.664 WP=0 wins=0.00% unsafe=1 timeout=15 updates=9188 elapsed=568.2 ETA=603.4s 
+TD3 9800/20000 ep=17 len=301 return=-12.271 avg10=-34.664 WP=0 wins=0.00% unsafe=1 timeout=15 updates=9288 elapsed=573.0 ETA=596.3s 
+TD3 9900/20000 ep=17 len=401 return=-16.286 avg10=-34.664 WP=0 wins=0.00% unsafe=1 timeout=15 updates=9388 elapsed=578.1 ETA=589.7s 
+TD3 10000/20000 ep=17 len=501 return=-20.595 avg10=-34.664 WP=0 wins=0.00% unsafe=1 timeout=15 updates=9488 elapsed=583.6 ETA=583.6s 
+Saved results/checkpoints/TD3_10000.mat
+TD3 10099/20000 ep=17 len=600 return=-24.520 avg10=-28.620 WP=0 wins=0.00% unsafe=1 timeout=16 updates=9587 elapsed=596.0 ETA=584.3s Timeout
+TD3 10100/20000 ep=18 len=1 return=-0.094 avg10=-28.620 WP=0 wins=0.00% unsafe=1 timeout=16 updates=9588 elapsed=596.0 ETA=584.2s 
+TD3 10200/20000 ep=18 len=101 return=-3.682 avg10=-28.620 WP=0 wins=0.00% unsafe=1 timeout=16 updates=9688 elapsed=600.2 ETA=576.6s 
+TD3 10300/20000 ep=18 len=201 return=-7.848 avg10=-28.620 WP=0 wins=0.00% unsafe=1 timeout=16 updates=9788 elapsed=604.9 ETA=569.7s 
+TD3 10400/20000 ep=18 len=301 return=-12.195 avg10=-28.620 WP=0 wins=0.00% unsafe=1 timeout=16 updates=9888 elapsed=609.7 ETA=562.8s 
+TD3 10500/20000 ep=18 len=401 return=-16.255 avg10=-28.620 WP=0 wins=0.00% unsafe=1 timeout=16 updates=9988 elapsed=615.3 ETA=556.7s 
+TD3 10600/20000 ep=18 len=501 return=-20.867 avg10=-28.620 WP=0 wins=0.00% unsafe=1 timeout=16 updates=10088 elapsed=620.8 ETA=550.5s 
+TD3 10699/20000 ep=18 len=600 return=-24.711 avg10=-28.089 WP=0 wins=0.00% unsafe=1 timeout=17 updates=10187 elapsed=624.9 ETA=543.3s Timeout
+TD3 10700/20000 ep=19 len=1 return=-0.094 avg10=-28.089 WP=0 wins=0.00% unsafe=1 timeout=17 updates=10188 elapsed=625.0 ETA=543.2s 
+TD3 10800/20000 ep=19 len=101 return=-3.473 avg10=-28.089 WP=0 wins=0.00% unsafe=1 timeout=17 updates=10288 elapsed=629.9 ETA=536.6s 
+TD3 10900/20000 ep=19 len=201 return=-7.878 avg10=-28.089 WP=0 wins=0.00% unsafe=1 timeout=17 updates=10388 elapsed=634.0 ETA=529.3s 
+TD3 11000/20000 ep=19 len=301 return=-12.088 avg10=-28.089 WP=0 wins=0.00% unsafe=1 timeout=17 updates=10488 elapsed=638.8 ETA=522.6s 
+TD3 11100/20000 ep=19 len=401 return=-15.983 avg10=-28.089 WP=0 wins=0.00% unsafe=1 timeout=17 updates=10588 elapsed=643.8 ETA=516.2s 
+TD3 11200/20000 ep=19 len=501 return=-20.334 avg10=-28.089 WP=0 wins=0.00% unsafe=1 timeout=17 updates=10688 elapsed=648.8 ETA=509.8s 
+TD3 11299/20000 ep=19 len=600 return=-24.101 avg10=-25.957 WP=0 wins=0.00% unsafe=1 timeout=18 updates=10787 elapsed=653.3 ETA=503.1s Timeout
+TD3 11300/20000 ep=20 len=1 return=-0.087 avg10=-25.957 WP=0 wins=0.00% unsafe=1 timeout=18 updates=10788 elapsed=653.3 ETA=503.0s 
+TD3 11400/20000 ep=20 len=101 return=-3.480 avg10=-25.957 WP=0 wins=0.00% unsafe=1 timeout=18 updates=10888 elapsed=658.0 ETA=496.4s 
+TD3 11500/20000 ep=20 len=201 return=-7.445 avg10=-25.957 WP=0 wins=0.00% unsafe=1 timeout=18 updates=10988 elapsed=662.7 ETA=489.8s 
+TD3 11600/20000 ep=20 len=301 return=-11.576 avg10=-25.957 WP=0 wins=0.00% unsafe=1 timeout=18 updates=11088 elapsed=668.8 ETA=484.3s 
+TD3 11700/20000 ep=20 len=401 return=-15.374 avg10=-25.957 WP=0 wins=0.00% unsafe=1 timeout=18 updates=11188 elapsed=674.5 ETA=478.5s 
+TD3 11800/20000 ep=20 len=501 return=-19.599 avg10=-25.957 WP=0 wins=0.00% unsafe=1 timeout=18 updates=11288 elapsed=679.5 ETA=472.2s 
+TD3 11899/20000 ep=20 len=600 return=-23.298 avg10=-25.579 WP=0 wins=0.00% unsafe=1 timeout=19 updates=11387 elapsed=684.2 ETA=465.8s Timeout
+TD3 11900/20000 ep=21 len=1 return=-0.088 avg10=-25.579 WP=0 wins=0.00% unsafe=1 timeout=19 updates=11388 elapsed=684.3 ETA=465.8s 
+TD3 12000/20000 ep=21 len=101 return=-3.315 avg10=-25.579 WP=0 wins=0.00% unsafe=1 timeout=19 updates=11488 elapsed=688.9 ETA=459.3s 
+Saved results/checkpoints/TD3_12000.mat
+TD3 12100/20000 ep=21 len=201 return=-7.267 avg10=-25.579 WP=0 wins=0.00% unsafe=1 timeout=19 updates=11588 elapsed=701.1 ETA=457.8s 
+TD3 12200/20000 ep=21 len=301 return=-11.210 avg10=-25.579 WP=0 wins=0.00% unsafe=1 timeout=19 updates=11688 elapsed=706.8 ETA=451.9s 
+TD3 12300/20000 ep=21 len=401 return=-15.280 avg10=-25.579 WP=0 wins=0.00% unsafe=1 timeout=19 updates=11788 elapsed=711.4 ETA=445.4s 
+TD3 12400/20000 ep=21 len=501 return=-19.238 avg10=-25.579 WP=0 wins=0.00% unsafe=1 timeout=19 updates=11888 elapsed=716.8 ETA=439.3s 
+TD3 12499/20000 ep=21 len=600 return=-23.123 avg10=-23.896 WP=0 wins=0.00% unsafe=1 timeout=20 updates=11987 elapsed=723.9 ETA=434.4s Timeout
+TD3 12500/20000 ep=22 len=1 return=-0.081 avg10=-23.896 WP=0 wins=0.00% unsafe=1 timeout=20 updates=11988 elapsed=724.0 ETA=434.4s 
+TD3 12600/20000 ep=22 len=101 return=-3.633 avg10=-23.896 WP=0 wins=0.00% unsafe=1 timeout=20 updates=12088 elapsed=728.7 ETA=427.9s 
+TD3 12700/20000 ep=22 len=201 return=-7.910 avg10=-23.896 WP=0 wins=0.00% unsafe=1 timeout=20 updates=12188 elapsed=733.0 ETA=421.3s 
+TD3 12800/20000 ep=22 len=301 return=-12.269 avg10=-23.896 WP=0 wins=0.00% unsafe=1 timeout=20 updates=12288 elapsed=737.9 ETA=415.1s 
+TD3 12900/20000 ep=22 len=401 return=-16.732 avg10=-23.896 WP=0 wins=0.00% unsafe=1 timeout=20 updates=12388 elapsed=742.8 ETA=408.9s 
+TD3 13000/20000 ep=22 len=501 return=-21.606 avg10=-23.896 WP=0 wins=0.00% unsafe=1 timeout=20 updates=12488 elapsed=748.5 ETA=403.0s 
+TD3 13099/20000 ep=22 len=600 return=-25.735 avg10=-24.056 WP=0 wins=0.00% unsafe=1 timeout=21 updates=12587 elapsed=753.7 ETA=397.1s Timeout
+TD3 13100/20000 ep=23 len=1 return=-0.110 avg10=-24.056 WP=0 wins=0.00% unsafe=1 timeout=21 updates=12588 elapsed=753.8 ETA=397.0s 
+TD3 13200/20000 ep=23 len=101 return=-3.846 avg10=-24.056 WP=0 wins=0.00% unsafe=1 timeout=21 updates=12688 elapsed=758.9 ETA=391.0s 
+TD3 13300/20000 ep=23 len=201 return=-8.013 avg10=-24.056 WP=0 wins=0.00% unsafe=1 timeout=21 updates=12788 elapsed=763.1 ETA=384.4s 
+TD3 13400/20000 ep=23 len=301 return=-12.225 avg10=-24.056 WP=0 wins=0.00% unsafe=1 timeout=21 updates=12888 elapsed=767.5 ETA=378.0s 
+TD3 13500/20000 ep=23 len=401 return=-16.475 avg10=-24.056 WP=0 wins=0.00% unsafe=1 timeout=21 updates=12988 elapsed=773.2 ETA=372.3s 
+TD3 13600/20000 ep=23 len=501 return=-20.719 avg10=-24.056 WP=0 wins=0.00% unsafe=1 timeout=21 updates=13088 elapsed=777.9 ETA=366.1s 
+TD3 13699/20000 ep=23 len=600 return=-24.496 avg10=-24.093 WP=0 wins=0.00% unsafe=1 timeout=22 updates=13187 elapsed=784.2 ETA=360.7s Timeout
+TD3 13700/20000 ep=24 len=1 return=-0.085 avg10=-24.093 WP=0 wins=0.00% unsafe=1 timeout=22 updates=13188 elapsed=784.2 ETA=360.6s 
+TD3 13800/20000 ep=24 len=101 return=-3.614 avg10=-24.093 WP=0 wins=0.00% unsafe=1 timeout=22 updates=13288 elapsed=789.1 ETA=354.5s 
+TD3 13900/20000 ep=24 len=201 return=-7.773 avg10=-24.093 WP=0 wins=0.00% unsafe=1 timeout=22 updates=13388 elapsed=793.8 ETA=348.4s 
+TD3 14000/20000 ep=24 len=301 return=-11.876 avg10=-24.093 WP=0 wins=0.00% unsafe=1 timeout=22 updates=13488 elapsed=799.5 ETA=342.7s 
+Saved results/checkpoints/TD3_14000.mat
+TD3 14100/20000 ep=24 len=401 return=-15.750 avg10=-24.093 WP=0 wins=0.00% unsafe=1 timeout=22 updates=13588 elapsed=812.9 ETA=340.2s 
+TD3 14200/20000 ep=24 len=501 return=-19.715 avg10=-24.093 WP=0 wins=0.00% unsafe=1 timeout=22 updates=13688 elapsed=818.2 ETA=334.2s 
+TD3 14299/20000 ep=24 len=600 return=-23.510 avg10=-24.050 WP=0 wins=0.00% unsafe=1 timeout=23 updates=13787 elapsed=825.7 ETA=329.2s Timeout
+TD3 14300/20000 ep=25 len=1 return=-0.101 avg10=-24.050 WP=0 wins=0.00% unsafe=1 timeout=23 updates=13788 elapsed=825.8 ETA=329.2s 
+TD3 14400/20000 ep=25 len=101 return=-3.473 avg10=-24.050 WP=0 wins=0.00% unsafe=1 timeout=23 updates=13888 elapsed=832.6 ETA=323.8s 
+TD3 14500/20000 ep=25 len=201 return=-6.779 avg10=-24.050 WP=0 wins=0.00% unsafe=1 timeout=23 updates=13988 elapsed=837.9 ETA=317.8s 
+TD3 14600/20000 ep=25 len=301 return=-11.008 avg10=-24.050 WP=0 wins=0.00% unsafe=1 timeout=23 updates=14088 elapsed=843.9 ETA=312.1s 
+TD3 14700/20000 ep=25 len=401 return=-15.079 avg10=-24.050 WP=0 wins=0.00% unsafe=1 timeout=23 updates=14188 elapsed=848.4 ETA=305.9s 
+TD3 14800/20000 ep=25 len=501 return=-19.332 avg10=-24.050 WP=0 wins=0.00% unsafe=1 timeout=23 updates=14288 elapsed=853.1 ETA=299.7s 
+TD3 14899/20000 ep=25 len=600 return=-23.041 avg10=-24.018 WP=0 wins=0.00% unsafe=1 timeout=24 updates=14387 elapsed=857.1 ETA=293.5s Timeout
+TD3 14900/20000 ep=26 len=1 return=-0.095 avg10=-24.018 WP=0 wins=0.00% unsafe=1 timeout=24 updates=14388 elapsed=857.2 ETA=293.4s 
+TD3 15000/20000 ep=26 len=101 return=-3.335 avg10=-24.018 WP=0 wins=0.00% unsafe=1 timeout=24 updates=14488 elapsed=861.3 ETA=287.1s 
+TD3 15100/20000 ep=26 len=201 return=-7.562 avg10=-24.018 WP=0 wins=0.00% unsafe=1 timeout=24 updates=14588 elapsed=867.0 ETA=281.3s 
+TD3 15200/20000 ep=26 len=301 return=-11.835 avg10=-24.018 WP=0 wins=0.00% unsafe=1 timeout=24 updates=14688 elapsed=870.6 ETA=274.9s 
+TD3 15300/20000 ep=26 len=401 return=-15.942 avg10=-24.018 WP=0 wins=0.00% unsafe=1 timeout=24 updates=14788 elapsed=874.7 ETA=268.7s 
+TD3 15400/20000 ep=26 len=501 return=-20.053 avg10=-24.018 WP=0 wins=0.00% unsafe=1 timeout=24 updates=14888 elapsed=879.5 ETA=262.7s 
+TD3 15499/20000 ep=26 len=600 return=-24.145 avg10=-24.068 WP=0 wins=0.00% unsafe=1 timeout=25 updates=14987 elapsed=883.8 ETA=256.7s Timeout
+TD3 15500/20000 ep=27 len=1 return=-0.109 avg10=-24.068 WP=0 wins=0.00% unsafe=1 timeout=25 updates=14988 elapsed=883.9 ETA=256.6s 
+TD3 15600/20000 ep=27 len=101 return=-3.571 avg10=-24.068 WP=0 wins=0.00% unsafe=1 timeout=25 updates=15088 elapsed=889.5 ETA=250.9s 
+TD3 15700/20000 ep=27 len=201 return=-7.774 avg10=-24.068 WP=0 wins=0.00% unsafe=1 timeout=25 updates=15188 elapsed=894.6 ETA=245.0s 
+TD3 15800/20000 ep=27 len=301 return=-11.883 avg10=-24.068 WP=0 wins=0.00% unsafe=1 timeout=25 updates=15288 elapsed=898.9 ETA=239.0s 
+TD3 15900/20000 ep=27 len=401 return=-16.018 avg10=-24.068 WP=0 wins=0.00% unsafe=1 timeout=25 updates=15388 elapsed=903.8 ETA=233.1s 
+TD3 16000/20000 ep=27 len=501 return=-20.057 avg10=-24.068 WP=0 wins=0.00% unsafe=1 timeout=25 updates=15488 elapsed=908.1 ETA=227.0s 
+Saved results/checkpoints/TD3_16000.mat
+TD3 16099/20000 ep=27 len=600 return=-23.916 avg10=-24.008 WP=0 wins=0.00% unsafe=1 timeout=26 updates=15587 elapsed=925.8 ETA=224.3s Timeout
+TD3 16100/20000 ep=28 len=1 return=-0.088 avg10=-24.008 WP=0 wins=0.00% unsafe=1 timeout=26 updates=15588 elapsed=925.9 ETA=224.3s 
+TD3 16200/20000 ep=28 len=101 return=-3.519 avg10=-24.008 WP=0 wins=0.00% unsafe=1 timeout=26 updates=15688 elapsed=930.7 ETA=218.3s 
+TD3 16300/20000 ep=28 len=201 return=-7.769 avg10=-24.008 WP=0 wins=0.00% unsafe=1 timeout=26 updates=15788 elapsed=934.9 ETA=212.2s 
+TD3 16400/20000 ep=28 len=301 return=-11.582 avg10=-24.008 WP=0 wins=0.00% unsafe=1 timeout=26 updates=15888 elapsed=939.3 ETA=206.2s 
+TD3 16500/20000 ep=28 len=401 return=-15.971 avg10=-24.008 WP=0 wins=0.00% unsafe=1 timeout=26 updates=15988 elapsed=943.9 ETA=200.2s 
+TD3 16600/20000 ep=28 len=501 return=-20.107 avg10=-24.008 WP=0 wins=0.00% unsafe=1 timeout=26 updates=16088 elapsed=948.5 ETA=194.3s 
+TD3 16699/20000 ep=28 len=600 return=-23.596 avg10=-23.896 WP=0 wins=0.00% unsafe=1 timeout=27 updates=16187 elapsed=952.4 ETA=188.3s Timeout
+TD3 16700/20000 ep=29 len=1 return=-0.089 avg10=-23.896 WP=0 wins=0.00% unsafe=1 timeout=27 updates=16188 elapsed=952.4 ETA=188.2s 
+TD3 16800/20000 ep=29 len=101 return=-3.340 avg10=-23.896 WP=0 wins=0.00% unsafe=1 timeout=27 updates=16288 elapsed=956.6 ETA=182.2s 
+TD3 16900/20000 ep=29 len=201 return=-7.125 avg10=-23.896 WP=0 wins=0.00% unsafe=1 timeout=27 updates=16388 elapsed=960.8 ETA=176.2s 
+TD3 17000/20000 ep=29 len=301 return=-11.335 avg10=-23.896 WP=0 wins=0.00% unsafe=1 timeout=27 updates=16488 elapsed=964.9 ETA=170.3s 
+TD3 17100/20000 ep=29 len=401 return=-15.011 avg10=-23.896 WP=0 wins=0.00% unsafe=1 timeout=27 updates=16588 elapsed=969.5 ETA=164.4s 
+TD3 17200/20000 ep=29 len=501 return=-19.164 avg10=-23.896 WP=0 wins=0.00% unsafe=1 timeout=27 updates=16688 elapsed=975.2 ETA=158.8s 
+TD3 17299/20000 ep=29 len=600 return=-23.104 avg10=-23.796 WP=0 wins=0.00% unsafe=1 timeout=28 updates=16787 elapsed=983.0 ETA=153.5s Timeout
+TD3 17300/20000 ep=30 len=1 return=-0.110 avg10=-23.796 WP=0 wins=0.00% unsafe=1 timeout=28 updates=16788 elapsed=983.2 ETA=153.4s 
+TD3 17400/20000 ep=30 len=101 return=-3.252 avg10=-23.796 WP=0 wins=0.00% unsafe=1 timeout=28 updates=16888 elapsed=989.8 ETA=147.9s 
+TD3 17500/20000 ep=30 len=201 return=-7.230 avg10=-23.796 WP=0 wins=0.00% unsafe=1 timeout=28 updates=16988 elapsed=994.5 ETA=142.1s 
+TD3 17600/20000 ep=30 len=301 return=-11.215 avg10=-23.796 WP=0 wins=0.00% unsafe=1 timeout=28 updates=17088 elapsed=1000.5 ETA=136.4s 
+TD3 17700/20000 ep=30 len=401 return=-15.186 avg10=-23.796 WP=0 wins=0.00% unsafe=1 timeout=28 updates=17188 elapsed=1005.4 ETA=130.7s 
+TD3 17800/20000 ep=30 len=501 return=-19.270 avg10=-23.796 WP=0 wins=0.00% unsafe=1 timeout=28 updates=17288 elapsed=1010.0 ETA=124.8s 
+TD3 17899/20000 ep=30 len=600 return=-23.037 avg10=-23.770 WP=0 wins=0.00% unsafe=1 timeout=29 updates=17387 elapsed=1014.5 ETA=119.1s Timeout
+TD3 17900/20000 ep=31 len=1 return=-0.085 avg10=-23.770 WP=0 wins=0.00% unsafe=1 timeout=29 updates=17388 elapsed=1014.6 ETA=119.0s 
+TD3 18000/20000 ep=31 len=101 return=-3.343 avg10=-23.770 WP=0 wins=0.00% unsafe=1 timeout=29 updates=17488 elapsed=1024.3 ETA=113.8s 
+Saved results/checkpoints/TD3_18000.mat
+TD3 18100/20000 ep=31 len=201 return=-7.648 avg10=-23.770 WP=0 wins=0.00% unsafe=1 timeout=29 updates=17588 elapsed=1043.2 ETA=109.5s 
+TD3 18200/20000 ep=31 len=301 return=-11.470 avg10=-23.770 WP=0 wins=0.00% unsafe=1 timeout=29 updates=17688 elapsed=1047.6 ETA=103.6s 
+TD3 18300/20000 ep=31 len=401 return=-15.818 avg10=-23.770 WP=0 wins=0.00% unsafe=1 timeout=29 updates=17788 elapsed=1051.5 ETA=97.7s 
+TD3 18400/20000 ep=31 len=501 return=-19.594 avg10=-23.770 WP=0 wins=0.00% unsafe=1 timeout=29 updates=17888 elapsed=1056.3 ETA=91.8s 
+TD3 18499/20000 ep=31 len=600 return=-23.456 avg10=-23.804 WP=0 wins=0.00% unsafe=1 timeout=30 updates=17987 elapsed=1060.6 ETA=86.1s Timeout
+TD3 18500/20000 ep=32 len=1 return=-0.087 avg10=-23.804 WP=0 wins=0.00% unsafe=1 timeout=30 updates=17988 elapsed=1060.7 ETA=86.0s 
+TD3 18600/20000 ep=32 len=101 return=-3.109 avg10=-23.804 WP=0 wins=0.00% unsafe=1 timeout=30 updates=18088 elapsed=1065.2 ETA=80.2s 
+TD3 18700/20000 ep=32 len=201 return=-6.559 avg10=-23.804 WP=0 wins=0.00% unsafe=1 timeout=30 updates=18188 elapsed=1069.8 ETA=74.4s 
+TD3 18800/20000 ep=32 len=301 return=-10.698 avg10=-23.804 WP=0 wins=0.00% unsafe=1 timeout=30 updates=18288 elapsed=1074.0 ETA=68.6s 
+TD3 18900/20000 ep=32 len=401 return=-14.315 avg10=-23.804 WP=0 wins=0.00% unsafe=1 timeout=30 updates=18388 elapsed=1078.9 ETA=62.8s 
+TD3 19000/20000 ep=32 len=501 return=-18.838 avg10=-23.804 WP=0 wins=0.00% unsafe=1 timeout=30 updates=18488 elapsed=1083.5 ETA=57.0s 
+TD3 19099/20000 ep=32 len=600 return=-22.762 avg10=-23.506 WP=0 wins=0.00% unsafe=1 timeout=31 updates=18587 elapsed=1088.1 ETA=51.3s Timeout
+TD3 19100/20000 ep=33 len=1 return=-0.094 avg10=-23.506 WP=0 wins=0.00% unsafe=1 timeout=31 updates=18588 elapsed=1088.2 ETA=51.3s 
+TD3 19200/20000 ep=33 len=101 return=-3.188 avg10=-23.506 WP=0 wins=0.00% unsafe=1 timeout=31 updates=18688 elapsed=1092.3 ETA=45.5s 
+TD3 19300/20000 ep=33 len=201 return=-8.188 avg10=-23.506 WP=0 wins=0.00% unsafe=1 timeout=31 updates=18788 elapsed=1100.9 ETA=39.9s 
+TD3 19400/20000 ep=33 len=301 return=-24.873 avg10=-23.506 WP=0 wins=0.00% unsafe=1 timeout=31 updates=18888 elapsed=1109.5 ETA=34.3s 
+TD3 19500/20000 ep=33 len=401 return=-41.105 avg10=-23.506 WP=0 wins=0.00% unsafe=1 timeout=31 updates=18988 elapsed=1115.2 ETA=28.6s 
+TD3 19599/20000 ep=33 len=500 return=-74.566 avg10=-28.513 WP=0 wins=0.00% unsafe=2 timeout=31 updates=19087 elapsed=1120.2 ETA=22.9s Self-collision
+TD3 19600/20000 ep=34 len=1 return=-0.098 avg10=-28.513 WP=0 wins=0.00% unsafe=2 timeout=31 updates=19088 elapsed=1120.3 ETA=22.9s 
+TD3 19700/20000 ep=34 len=101 return=-2.814 avg10=-28.513 WP=0 wins=0.00% unsafe=2 timeout=31 updates=19188 elapsed=1124.9 ETA=17.1s 
+TD3 19800/20000 ep=34 len=201 return=-6.699 avg10=-28.513 WP=0 wins=0.00% unsafe=2 timeout=31 updates=19288 elapsed=1129.9 ETA=11.4s 
+TD3 19900/20000 ep=34 len=301 return=-11.205 avg10=-28.513 WP=0 wins=0.00% unsafe=2 timeout=31 updates=19388 elapsed=1134.2 ETA=5.7s 
+TD3 20000/20000 ep=34 len=401 return=-15.352 avg10=-28.513 WP=0 wins=0.00% unsafe=2 timeout=31 updates=19488 elapsed=1139.7 ETA=0.0s 
+Saved results/checkpoints/TD3_20000.mat
+COMPLETE TD3 measured environment steps = 20000 | learning calls 19488 | complete episodes 33 | budget-cut steps 401 | elapsed 1141.551 s
+SAC 100/20000 ep=1 len=100 return=-17.476 avg10=NaN WP=0 wins=NaN% unsafe=0 timeout=0 updates=0 elapsed=2.4 ETA=480.1s 
+SAC 200/20000 ep=1 len=200 return=-35.132 avg10=NaN WP=0 wins=NaN% unsafe=0 timeout=0 updates=0 elapsed=8.3 ETA=823.1s 
+SAC 300/20000 ep=1 len=300 return=-49.894 avg10=NaN WP=0 wins=NaN% unsafe=0 timeout=0 updates=0 elapsed=10.6 ETA=694.9s 
+SAC 400/20000 ep=1 len=400 return=-63.506 avg10=NaN WP=1 wins=NaN% unsafe=0 timeout=0 updates=0 elapsed=12.5 ETA=612.0s 
+SAC 500/20000 ep=1 len=500 return=-80.430 avg10=NaN WP=1 wins=NaN% unsafe=0 timeout=0 updates=0 elapsed=15.1 ETA=589.7s 
+SAC 600/20000 ep=1 len=600 return=-93.635 avg10=-93.635 WP=1 wins=0.00% unsafe=0 timeout=1 updates=88 elapsed=25.0 ETA=808.1s Timeout
+SAC 700/20000 ep=2 len=100 return=-11.714 avg10=-93.635 WP=1 wins=0.00% unsafe=0 timeout=1 updates=188 elapsed=37.1 ETA=1022.7s 
+SAC 800/20000 ep=2 len=200 return=-29.754 avg10=-93.635 WP=1 wins=0.00% unsafe=0 timeout=1 updates=288 elapsed=44.5 ETA=1067.5s 
+SAC 900/20000 ep=2 len=300 return=-47.423 avg10=-93.635 WP=1 wins=0.00% unsafe=0 timeout=1 updates=388 elapsed=50.7 ETA=1075.8s 
+SAC 1000/20000 ep=2 len=400 return=-60.370 avg10=-93.635 WP=1 wins=0.00% unsafe=0 timeout=1 updates=488 elapsed=56.7 ETA=1077.2s 
+SAC 1100/20000 ep=2 len=500 return=-69.205 avg10=-93.635 WP=2 wins=0.00% unsafe=0 timeout=1 updates=588 elapsed=63.0 ETA=1082.8s 
+SAC 1189/20000 ep=2 len=589 return=-99.341 avg10=-96.488 WP=2 wins=0.00% unsafe=1 timeout=1 updates=677 elapsed=68.6 ETA=1086.1s Self-collision
+SAC 1200/20000 ep=3 len=11 return=0.730 avg10=-96.488 WP=0 wins=0.00% unsafe=1 timeout=1 updates=688 elapsed=69.3 ETA=1085.4s 
+SAC 1300/20000 ep=3 len=111 return=-7.268 avg10=-96.488 WP=2 wins=0.00% unsafe=1 timeout=1 updates=788 elapsed=75.0 ETA=1078.5s 
+SAC 1400/20000 ep=3 len=211 return=-14.008 avg10=-96.488 WP=2 wins=0.00% unsafe=1 timeout=1 updates=888 elapsed=86.3 ETA=1146.0s 
+SAC 1494/20000 ep=3 len=305 return=-12.352 avg10=-68.443 WP=4 wins=33.33% unsafe=1 timeout=1 updates=982 elapsed=96.3 ETA=1192.4s Success
+SAC 1500/20000 ep=4 len=6 return=0.723 avg10=-68.443 WP=0 wins=33.33% unsafe=1 timeout=1 updates=988 elapsed=96.7 ETA=1192.2s 
+SAC 1600/20000 ep=4 len=106 return=-5.632 avg10=-68.443 WP=2 wins=33.33% unsafe=1 timeout=1 updates=1088 elapsed=104.6 ETA=1202.7s 
+SAC 1700/20000 ep=4 len=206 return=-11.396 avg10=-68.443 WP=2 wins=33.33% unsafe=1 timeout=1 updates=1188 elapsed=111.1 ETA=1196.2s 
+SAC 1732/20000 ep=4 len=238 return=-6.660 avg10=-52.997 WP=4 wins=50.00% unsafe=1 timeout=1 updates=1220 elapsed=113.2 ETA=1193.6s Success
+SAC 1800/20000 ep=5 len=68 return=-2.978 avg10=-52.997 WP=2 wins=50.00% unsafe=1 timeout=1 updates=1288 elapsed=117.3 ETA=1185.7s 
+SAC 1849/20000 ep=5 len=117 return=2.449 avg10=-41.908 WP=4 wins=60.00% unsafe=1 timeout=1 updates=1337 elapsed=120.0 ETA=1177.7s Success
+SAC 1900/20000 ep=6 len=51 return=-1.430 avg10=-41.908 WP=1 wins=60.00% unsafe=1 timeout=1 updates=1388 elapsed=124.7 ETA=1188.0s 
+SAC 1960/20000 ep=6 len=111 return=3.033 avg10=-34.418 WP=4 wins=66.67% unsafe=1 timeout=1 updates=1448 elapsed=132.3 ETA=1217.4s Success
+SAC 2000/20000 ep=7 len=40 return=0.054 avg10=-34.418 WP=1 wins=66.67% unsafe=1 timeout=1 updates=1488 elapsed=135.3 ETA=1217.5s 
+Saved results/checkpoints/SAC_02000.mat
+SAC 2052/20000 ep=7 len=92 return=5.324 avg10=-28.740 WP=4 wins=71.43% unsafe=1 timeout=1 updates=1540 elapsed=141.4 ETA=1237.0s Success
+SAC 2100/20000 ep=8 len=48 return=-0.693 avg10=-28.740 WP=2 wins=71.43% unsafe=1 timeout=1 updates=1588 elapsed=144.8 ETA=1234.3s 
+SAC 2170/20000 ep=8 len=118 return=3.855 avg10=-24.666 WP=4 wins=75.00% unsafe=1 timeout=1 updates=1658 elapsed=149.7 ETA=1229.9s Success
+SAC 2200/20000 ep=9 len=30 return=-0.512 avg10=-24.666 WP=1 wins=75.00% unsafe=1 timeout=1 updates=1688 elapsed=151.4 ETA=1224.9s 
+SAC 2294/20000 ep=9 len=124 return=3.550 avg10=-21.531 WP=4 wins=77.78% unsafe=1 timeout=1 updates=1782 elapsed=157.1 ETA=1212.6s Success
+SAC 2300/20000 ep=10 len=6 return=0.790 avg10=-21.531 WP=0 wins=77.78% unsafe=1 timeout=1 updates=1788 elapsed=157.5 ETA=1211.9s 
+SAC 2380/20000 ep=10 len=86 return=6.203 avg10=-18.757 WP=4 wins=80.00% unsafe=1 timeout=1 updates=1868 elapsed=162.7 ETA=1204.6s Success
+SAC 2400/20000 ep=11 len=20 return=0.161 avg10=-18.757 WP=1 wins=80.00% unsafe=1 timeout=1 updates=1888 elapsed=163.9 ETA=1202.2s 
+SAC 2473/20000 ep=11 len=93 return=5.984 avg10=-8.796 WP=4 wins=81.82% unsafe=1 timeout=1 updates=1961 elapsed=168.9 ETA=1197.0s Success
+SAC 2500/20000 ep=12 len=27 return=0.007 avg10=-8.796 WP=1 wins=81.82% unsafe=1 timeout=1 updates=1988 elapsed=170.6 ETA=1194.2s 
+SAC 2549/20000 ep=12 len=76 return=6.888 avg10=1.827 WP=4 wins=83.33% unsafe=1 timeout=1 updates=2037 elapsed=174.0 ETA=1191.2s Success
+SAC 2600/20000 ep=13 len=51 return=0.888 avg10=1.827 WP=2 wins=83.33% unsafe=1 timeout=1 updates=2088 elapsed=177.6 ETA=1188.6s 
+SAC 2627/20000 ep=13 len=78 return=6.691 avg10=3.732 WP=4 wins=84.62% unsafe=1 timeout=1 updates=2115 elapsed=179.5 ETA=1187.0s Success
+SAC 2700/20000 ep=14 len=73 return=-0.063 avg10=3.732 WP=3 wins=84.62% unsafe=1 timeout=1 updates=2188 elapsed=184.8 ETA=1184.3s 
+SAC 2720/20000 ep=14 len=93 return=6.071 avg10=5.005 WP=4 wins=85.71% unsafe=1 timeout=1 updates=2208 elapsed=186.3 ETA=1183.6s Success
+SAC 2800/20000 ep=15 len=80 return=-0.419 avg10=5.005 WP=3 wins=85.71% unsafe=1 timeout=1 updates=2288 elapsed=191.5 ETA=1176.7s 
+SAC 2812/20000 ep=15 len=92 return=5.713 avg10=5.331 WP=4 wins=86.67% unsafe=1 timeout=1 updates=2300 elapsed=192.4 ETA=1176.1s Success
+SAC 2888/20000 ep=16 len=76 return=7.053 avg10=5.733 WP=4 wins=87.50% unsafe=1 timeout=1 updates=2376 elapsed=197.7 ETA=1171.4s Success
+SAC 2900/20000 ep=17 len=12 return=1.981 avg10=5.733 WP=0 wins=87.50% unsafe=1 timeout=1 updates=2388 elapsed=198.5 ETA=1170.5s 
+SAC 2978/20000 ep=17 len=90 return=6.273 avg10=5.828 WP=4 wins=88.24% unsafe=1 timeout=1 updates=2466 elapsed=204.2 ETA=1167.0s Success
+SAC 3000/20000 ep=18 len=22 return=0.359 avg10=5.828 WP=1 wins=88.24% unsafe=1 timeout=1 updates=2488 elapsed=205.7 ETA=1165.5s 
+SAC 3058/20000 ep=18 len=80 return=7.031 avg10=6.146 WP=4 wins=88.89% unsafe=1 timeout=1 updates=2546 elapsed=210.5 ETA=1166.1s Success
+SAC 3100/20000 ep=19 len=42 return=0.630 avg10=6.146 WP=2 wins=88.89% unsafe=1 timeout=1 updates=2588 elapsed=213.5 ETA=1163.9s 
+SAC 3135/20000 ep=19 len=77 return=6.753 avg10=6.466 WP=4 wins=89.47% unsafe=1 timeout=1 updates=2623 elapsed=216.4 ETA=1164.0s Success
+SAC 3200/20000 ep=20 len=65 return=1.286 avg10=6.466 WP=2 wins=89.47% unsafe=1 timeout=1 updates=2688 elapsed=221.5 ETA=1162.8s 
+SAC 3220/20000 ep=20 len=85 return=6.516 avg10=6.497 WP=4 wins=90.00% unsafe=1 timeout=1 updates=2708 elapsed=223.1 ETA=1162.4s Success
+SAC 3300/20000 ep=21 len=80 return=2.214 avg10=6.497 WP=3 wins=90.00% unsafe=1 timeout=1 updates=2788 elapsed=229.1 ETA=1159.2s 
+SAC 3302/20000 ep=21 len=82 return=6.769 avg10=6.576 WP=4 wins=90.48% unsafe=1 timeout=1 updates=2790 elapsed=229.3 ETA=1159.3s Success
+SAC 3373/20000 ep=22 len=71 return=7.445 avg10=6.632 WP=4 wins=90.91% unsafe=1 timeout=1 updates=2861 elapsed=234.8 ETA=1157.6s Success
+SAC 3400/20000 ep=23 len=27 return=1.656 avg10=6.632 WP=1 wins=90.91% unsafe=1 timeout=1 updates=2888 elapsed=237.1 ETA=1157.6s 
+SAC 3444/20000 ep=23 len=71 return=7.707 avg10=6.733 WP=4 wins=91.30% unsafe=1 timeout=1 updates=2932 elapsed=240.4 ETA=1155.6s Success
+SAC 3500/20000 ep=24 len=56 return=0.985 avg10=6.733 WP=3 wins=91.30% unsafe=1 timeout=1 updates=2988 elapsed=244.5 ETA=1152.8s 
+SAC 3517/20000 ep=24 len=73 return=7.342 avg10=6.860 WP=4 wins=91.67% unsafe=1 timeout=1 updates=3005 elapsed=246.2 ETA=1153.7s Success
+SAC 3588/20000 ep=25 len=71 return=7.585 avg10=7.047 WP=4 wins=92.00% unsafe=1 timeout=1 updates=3076 elapsed=252.0 ETA=1152.7s Success
+SAC 3600/20000 ep=26 len=12 return=1.841 avg10=7.047 WP=0 wins=92.00% unsafe=1 timeout=1 updates=3088 elapsed=253.0 ETA=1152.6s 
+SAC 3662/20000 ep=26 len=74 return=7.291 avg10=7.071 WP=4 wins=92.31% unsafe=1 timeout=1 updates=3150 elapsed=257.9 ETA=1150.4s Success
+SAC 3700/20000 ep=27 len=38 return=1.145 avg10=7.071 WP=2 wins=92.31% unsafe=1 timeout=1 updates=3188 elapsed=260.9 ETA=1149.5s 
+SAC 3733/20000 ep=27 len=71 return=7.587 avg10=7.203 WP=4 wins=92.59% unsafe=1 timeout=1 updates=3221 elapsed=263.9 ETA=1149.9s Success
+SAC 3800/20000 ep=28 len=67 return=2.604 avg10=7.203 WP=3 wins=92.59% unsafe=1 timeout=1 updates=3288 elapsed=271.0 ETA=1155.3s 
+SAC 3805/20000 ep=28 len=72 return=7.489 avg10=7.248 WP=4 wins=92.86% unsafe=1 timeout=1 updates=3293 elapsed=271.5 ETA=1155.7s Success
+SAC 3877/20000 ep=29 len=72 return=7.525 avg10=7.326 WP=4 wins=93.10% unsafe=1 timeout=1 updates=3365 elapsed=277.4 ETA=1153.8s Success
+SAC 3900/20000 ep=30 len=23 return=0.316 avg10=7.326 WP=1 wins=93.10% unsafe=1 timeout=1 updates=3388 elapsed=279.3 ETA=1152.8s 
+SAC 3948/20000 ep=30 len=71 return=7.582 avg10=7.432 WP=4 wins=93.33% unsafe=1 timeout=1 updates=3436 elapsed=283.1 ETA=1151.2s Success
+SAC 4000/20000 ep=31 len=52 return=2.640 avg10=7.432 WP=2 wins=93.33% unsafe=1 timeout=1 updates=3488 elapsed=287.3 ETA=1149.1s 
+Saved results/checkpoints/SAC_04000.mat
+SAC 4019/20000 ep=31 len=71 return=7.594 avg10=7.515 WP=4 wins=93.55% unsafe=1 timeout=1 updates=3507 elapsed=291.4 ETA=1158.9s Success
+SAC 4091/20000 ep=32 len=72 return=7.484 avg10=7.519 WP=4 wins=93.75% unsafe=1 timeout=1 updates=3579 elapsed=297.7 ETA=1157.6s Success
+SAC 4100/20000 ep=33 len=9 return=1.713 avg10=7.519 WP=0 wins=93.75% unsafe=1 timeout=1 updates=3588 elapsed=298.4 ETA=1157.4s 
+SAC 4162/20000 ep=33 len=71 return=7.442 avg10=7.492 WP=4 wins=93.94% unsafe=1 timeout=1 updates=3650 elapsed=303.5 ETA=1154.8s Success
+SAC 4200/20000 ep=34 len=38 return=1.058 avg10=7.492 WP=2 wins=93.94% unsafe=1 timeout=1 updates=3688 elapsed=306.5 ETA=1153.2s 
+SAC 4237/20000 ep=34 len=75 return=7.155 avg10=7.474 WP=4 wins=94.12% unsafe=1 timeout=1 updates=3725 elapsed=309.5 ETA=1151.4s Success
+SAC 4300/20000 ep=35 len=63 return=2.571 avg10=7.474 WP=3 wins=94.12% unsafe=1 timeout=1 updates=3788 elapsed=315.0 ETA=1150.2s 
+SAC 4307/20000 ep=35 len=70 return=7.681 avg10=7.483 WP=4 wins=94.29% unsafe=1 timeout=1 updates=3795 elapsed=315.6 ETA=1150.0s Success
+SAC 4380/20000 ep=36 len=73 return=7.675 avg10=7.522 WP=4 wins=94.44% unsafe=1 timeout=1 updates=3868 elapsed=321.9 ETA=1148.0s Success
+SAC 4400/20000 ep=37 len=20 return=0.202 avg10=7.522 WP=1 wins=94.44% unsafe=1 timeout=1 updates=3888 elapsed=323.7 ETA=1147.6s 
+SAC 4449/20000 ep=37 len=69 return=7.955 avg10=7.558 WP=4 wins=94.59% unsafe=1 timeout=1 updates=3937 elapsed=328.1 ETA=1146.7s Success
+SAC 4500/20000 ep=38 len=51 return=2.389 avg10=7.558 WP=2 wins=94.59% unsafe=1 timeout=1 updates=3988 elapsed=332.2 ETA=1144.2s 
+SAC 4519/20000 ep=38 len=70 return=7.612 avg10=7.571 WP=4 wins=94.74% unsafe=1 timeout=1 updates=4007 elapsed=334.0 ETA=1144.1s Success
+SAC 4594/20000 ep=39 len=75 return=7.248 avg10=7.543 WP=4 wins=94.87% unsafe=1 timeout=1 updates=4082 elapsed=340.1 ETA=1140.5s Success
+SAC 4600/20000 ep=40 len=6 return=0.877 avg10=7.543 WP=0 wins=94.87% unsafe=1 timeout=1 updates=4088 elapsed=340.6 ETA=1140.3s 
+SAC 4663/20000 ep=40 len=69 return=7.764 avg10=7.561 WP=4 wins=95.00% unsafe=1 timeout=1 updates=4151 elapsed=346.1 ETA=1138.4s Success
+SAC 4700/20000 ep=41 len=37 return=1.241 avg10=7.561 WP=2 wins=95.00% unsafe=1 timeout=1 updates=4188 elapsed=349.2 ETA=1136.8s 
+SAC 4733/20000 ep=41 len=70 return=7.733 avg10=7.575 WP=4 wins=95.12% unsafe=1 timeout=1 updates=4221 elapsed=352.0 ETA=1135.5s Success
+SAC 4800/20000 ep=42 len=67 return=2.533 avg10=7.575 WP=3 wins=95.12% unsafe=1 timeout=1 updates=4288 elapsed=357.8 ETA=1132.9s 
+SAC 4805/20000 ep=42 len=72 return=7.501 avg10=7.577 WP=4 wins=95.24% unsafe=1 timeout=1 updates=4293 elapsed=358.2 ETA=1132.7s Success
+SAC 4878/20000 ep=43 len=73 return=7.349 avg10=7.567 WP=4 wins=95.35% unsafe=1 timeout=1 updates=4366 elapsed=365.0 ETA=1131.7s Success
+SAC 4900/20000 ep=44 len=22 return=0.384 avg10=7.567 WP=1 wins=95.35% unsafe=1 timeout=1 updates=4388 elapsed=367.0 ETA=1130.8s 
+SAC 4948/20000 ep=44 len=70 return=7.613 avg10=7.613 WP=4 wins=95.45% unsafe=1 timeout=1 updates=4436 elapsed=371.2 ETA=1129.2s Success
+SAC 5000/20000 ep=45 len=52 return=2.263 avg10=7.613 WP=2 wins=95.45% unsafe=1 timeout=1 updates=4488 elapsed=375.7 ETA=1127.0s 
+SAC 5021/20000 ep=45 len=73 return=7.567 avg10=7.602 WP=4 wins=95.56% unsafe=1 timeout=1 updates=4509 elapsed=378.8 ETA=1130.0s Success
+SAC 5091/20000 ep=46 len=70 return=7.896 avg10=7.624 WP=4 wins=95.65% unsafe=1 timeout=1 updates=4579 elapsed=385.2 ETA=1128.0s Success
+SAC 5100/20000 ep=47 len=9 return=1.978 avg10=7.624 WP=0 wins=95.65% unsafe=1 timeout=1 updates=4588 elapsed=386.0 ETA=1127.7s 
+SAC 5161/20000 ep=47 len=70 return=7.823 avg10=7.611 WP=4 wins=95.74% unsafe=1 timeout=1 updates=4649 elapsed=392.4 ETA=1128.3s Success
+SAC 5200/20000 ep=48 len=39 return=1.128 avg10=7.611 WP=2 wins=95.74% unsafe=1 timeout=1 updates=4688 elapsed=395.9 ETA=1126.8s 
+SAC 5233/20000 ep=48 len=72 return=7.677 avg10=7.617 WP=4 wins=95.83% unsafe=1 timeout=1 updates=4721 elapsed=399.2 ETA=1126.6s Success
+SAC 5300/20000 ep=49 len=67 return=2.806 avg10=7.617 WP=3 wins=95.83% unsafe=1 timeout=1 updates=4788 elapsed=405.3 ETA=1124.2s 
+SAC 5304/20000 ep=49 len=71 return=7.734 avg10=7.666 WP=4 wins=95.92% unsafe=1 timeout=1 updates=4792 elapsed=405.7 ETA=1124.1s Success
+SAC 5376/20000 ep=50 len=72 return=7.575 avg10=7.647 WP=4 wins=96.00% unsafe=1 timeout=1 updates=4864 elapsed=412.2 ETA=1121.2s Success
+SAC 5400/20000 ep=51 len=24 return=0.719 avg10=7.647 WP=1 wins=96.00% unsafe=1 timeout=1 updates=4888 elapsed=414.3 ETA=1120.2s 
+SAC 5449/20000 ep=51 len=73 return=7.702 avg10=7.644 WP=4 wins=96.08% unsafe=1 timeout=1 updates=4937 elapsed=418.8 ETA=1118.2s Success
+SAC 5500/20000 ep=52 len=51 return=2.860 avg10=7.644 WP=2 wins=96.08% unsafe=1 timeout=1 updates=4988 elapsed=423.3 ETA=1115.9s 
+SAC 5521/20000 ep=52 len=72 return=7.585 avg10=7.652 WP=4 wins=96.15% unsafe=1 timeout=1 updates=5009 elapsed=425.4 ETA=1115.5s Success
+SAC 5592/20000 ep=53 len=71 return=7.771 avg10=7.694 WP=4 wins=96.23% unsafe=1 timeout=1 updates=5080 elapsed=432.2 ETA=1113.6s Success
+SAC 5600/20000 ep=54 len=8 return=1.532 avg10=7.694 WP=0 wins=96.23% unsafe=1 timeout=1 updates=5088 elapsed=432.9 ETA=1113.3s 
+SAC 5661/20000 ep=54 len=69 return=7.927 avg10=7.726 WP=4 wins=96.30% unsafe=1 timeout=1 updates=5149 elapsed=439.1 ETA=1112.2s Success
+SAC 5700/20000 ep=55 len=39 return=0.926 avg10=7.726 WP=2 wins=96.30% unsafe=1 timeout=1 updates=5188 elapsed=442.6 ETA=1110.3s 
+SAC 5733/20000 ep=55 len=72 return=7.517 avg10=7.721 WP=4 wins=96.36% unsafe=1 timeout=1 updates=5221 elapsed=445.6 ETA=1109.0s Success
+SAC 5800/20000 ep=56 len=67 return=2.116 avg10=7.721 WP=3 wins=96.36% unsafe=1 timeout=1 updates=5288 elapsed=452.0 ETA=1106.6s 
+SAC 5808/20000 ep=56 len=75 return=7.370 avg10=7.668 WP=4 wins=96.43% unsafe=1 timeout=1 updates=5296 elapsed=452.7 ETA=1106.3s Success
+SAC 5881/20000 ep=57 len=73 return=7.285 avg10=7.614 WP=4 wins=96.49% unsafe=1 timeout=1 updates=5369 elapsed=459.7 ETA=1103.6s Success
+SAC 5900/20000 ep=58 len=19 return=2.131 avg10=7.614 WP=0 wins=96.49% unsafe=1 timeout=1 updates=5388 elapsed=461.5 ETA=1103.0s 
+SAC 5960/20000 ep=58 len=79 return=6.841 avg10=7.531 WP=4 wins=96.55% unsafe=1 timeout=1 updates=5448 elapsed=467.4 ETA=1100.9s Success
+SAC 6000/20000 ep=59 len=40 return=1.477 avg10=7.531 WP=1 wins=96.55% unsafe=1 timeout=1 updates=5488 elapsed=471.7 ETA=1100.7s 
+Saved results/checkpoints/SAC_06000.mat
+SAC 6040/20000 ep=59 len=80 return=6.654 avg10=7.423 WP=4 wins=96.61% unsafe=1 timeout=1 updates=5528 elapsed=479.0 ETA=1107.0s Success
+SAC 6100/20000 ep=60 len=60 return=0.670 avg10=7.423 WP=3 wins=96.61% unsafe=1 timeout=1 updates=5588 elapsed=484.3 ETA=1103.5s 
+SAC 6119/20000 ep=60 len=79 return=6.760 avg10=7.341 WP=4 wins=96.67% unsafe=1 timeout=1 updates=5607 elapsed=486.0 ETA=1102.4s Success
+SAC 6196/20000 ep=61 len=77 return=7.020 avg10=7.273 WP=4 wins=96.72% unsafe=1 timeout=1 updates=5684 elapsed=493.2 ETA=1098.8s Success
+SAC 6200/20000 ep=62 len=4 return=0.168 avg10=7.273 WP=0 wins=96.72% unsafe=1 timeout=1 updates=5688 elapsed=493.6 ETA=1098.7s 
+SAC 6275/20000 ep=62 len=79 return=6.755 avg10=7.190 WP=4 wins=96.77% unsafe=1 timeout=1 updates=5763 elapsed=500.6 ETA=1094.9s Success
+SAC 6300/20000 ep=63 len=25 return=-0.116 avg10=7.190 WP=1 wins=96.77% unsafe=1 timeout=1 updates=5788 elapsed=502.9 ETA=1093.6s 
+SAC 6355/20000 ep=63 len=80 return=6.760 avg10=7.089 WP=4 wins=96.83% unsafe=1 timeout=1 updates=5843 elapsed=507.9 ETA=1090.4s Success
+SAC 6400/20000 ep=64 len=45 return=-0.019 avg10=7.089 WP=2 wins=96.83% unsafe=1 timeout=1 updates=5888 elapsed=512.1 ETA=1088.2s 
+SAC 6438/20000 ep=64 len=83 return=6.261 avg10=6.922 WP=4 wins=96.88% unsafe=1 timeout=1 updates=5926 elapsed=521.0 ETA=1097.6s Success
+SAC 6500/20000 ep=65 len=62 return=1.741 avg10=6.922 WP=2 wins=96.88% unsafe=1 timeout=1 updates=5988 elapsed=553.5 ETA=1149.6s 
+SAC 6520/20000 ep=65 len=82 return=6.702 avg10=6.841 WP=4 wins=96.92% unsafe=1 timeout=1 updates=6008 elapsed=555.8 ETA=1149.1s Success
+SAC 6599/20000 ep=66 len=79 return=6.897 avg10=6.793 WP=4 wins=96.97% unsafe=1 timeout=1 updates=6087 elapsed=563.5 ETA=1144.3s Success
+SAC 6600/20000 ep=67 len=1 return=0.050 avg10=6.793 WP=0 wins=96.97% unsafe=1 timeout=1 updates=6088 elapsed=563.6 ETA=1144.2s 
+SAC 6680/20000 ep=67 len=81 return=6.922 avg10=6.757 WP=4 wins=97.01% unsafe=1 timeout=1 updates=6168 elapsed=571.7 ETA=1139.9s Success
+SAC 6700/20000 ep=68 len=20 return=-0.241 avg10=6.757 WP=1 wins=97.01% unsafe=1 timeout=1 updates=6188 elapsed=573.5 ETA=1138.5s 
+SAC 6758/20000 ep=68 len=78 return=7.057 avg10=6.779 WP=4 wins=97.06% unsafe=1 timeout=1 updates=6246 elapsed=578.9 ETA=1134.4s Success
+SAC 6800/20000 ep=69 len=42 return=1.496 avg10=6.779 WP=1 wins=97.06% unsafe=1 timeout=1 updates=6288 elapsed=582.9 ETA=1131.4s 
+SAC 6843/20000 ep=69 len=85 return=6.529 avg10=6.766 WP=4 wins=97.10% unsafe=1 timeout=1 updates=6331 elapsed=587.0 ETA=1128.7s Success
+SAC 6900/20000 ep=70 len=57 return=1.171 avg10=6.766 WP=3 wins=97.10% unsafe=1 timeout=1 updates=6388 elapsed=592.6 ETA=1125.1s 
+SAC 6917/20000 ep=70 len=74 return=7.431 avg10=6.833 WP=4 wins=97.14% unsafe=1 timeout=1 updates=6405 elapsed=594.2 ETA=1123.9s Success
+SAC 6993/20000 ep=71 len=76 return=7.293 avg10=6.861 WP=4 wins=97.18% unsafe=1 timeout=1 updates=6481 elapsed=601.4 ETA=1118.7s Success
+SAC 7000/20000 ep=72 len=7 return=0.985 avg10=6.861 WP=0 wins=97.18% unsafe=1 timeout=1 updates=6488 elapsed=602.1 ETA=1118.1s 
+SAC 7070/20000 ep=72 len=77 return=7.216 avg10=6.907 WP=4 wins=97.22% unsafe=1 timeout=1 updates=6558 elapsed=608.8 ETA=1113.5s Success
+SAC 7100/20000 ep=73 len=30 return=0.156 avg10=6.907 WP=1 wins=97.22% unsafe=1 timeout=1 updates=6588 elapsed=611.7 ETA=1111.3s 
+SAC 7157/20000 ep=73 len=87 return=6.401 avg10=6.871 WP=4 wins=97.26% unsafe=1 timeout=1 updates=6645 elapsed=617.0 ETA=1107.3s Success
+SAC 7200/20000 ep=74 len=43 return=1.993 avg10=6.871 WP=1 wins=97.26% unsafe=1 timeout=1 updates=6688 elapsed=621.4 ETA=1104.8s 
+SAC 7244/20000 ep=74 len=87 return=6.417 avg10=6.886 WP=4 wins=97.30% unsafe=1 timeout=1 updates=6732 elapsed=626.1 ETA=1102.5s Success
+SAC 7300/20000 ep=75 len=56 return=2.277 avg10=6.886 WP=2 wins=97.30% unsafe=1 timeout=1 updates=6788 elapsed=632.0 ETA=1099.4s 
+SAC 7320/20000 ep=75 len=76 return=7.313 avg10=6.947 WP=4 wins=97.33% unsafe=1 timeout=1 updates=6808 elapsed=634.1 ETA=1098.3s Success
+SAC 7395/20000 ep=76 len=75 return=7.512 avg10=7.009 WP=4 wins=97.37% unsafe=1 timeout=1 updates=6883 elapsed=641.6 ETA=1093.6s Success
+SAC 7400/20000 ep=77 len=5 return=0.326 avg10=7.009 WP=0 wins=97.37% unsafe=1 timeout=1 updates=6888 elapsed=642.0 ETA=1093.2s 
+SAC 7471/20000 ep=77 len=76 return=7.149 avg10=7.032 WP=4 wins=97.40% unsafe=1 timeout=1 updates=6959 elapsed=649.0 ETA=1088.4s Success
+SAC 7500/20000 ep=78 len=29 return=1.003 avg10=7.032 WP=1 wins=97.40% unsafe=1 timeout=1 updates=6988 elapsed=652.0 ETA=1086.7s 
+SAC 7548/20000 ep=78 len=77 return=7.235 avg10=7.049 WP=4 wins=97.44% unsafe=1 timeout=1 updates=7036 elapsed=657.2 ETA=1084.2s Success
+SAC 7600/20000 ep=79 len=52 return=1.856 avg10=7.049 WP=2 wins=97.44% unsafe=1 timeout=1 updates=7088 elapsed=662.3 ETA=1080.6s 
+SAC 7622/20000 ep=79 len=74 return=7.303 avg10=7.127 WP=4 wins=97.47% unsafe=1 timeout=1 updates=7110 elapsed=664.4 ETA=1079.0s Success
+SAC 7700/20000 ep=80 len=78 return=2.332 avg10=7.127 WP=3 wins=97.47% unsafe=1 timeout=1 updates=7188 elapsed=672.3 ETA=1074.0s 
+SAC 7703/20000 ep=80 len=81 return=6.976 avg10=7.081 WP=4 wins=97.50% unsafe=1 timeout=1 updates=7191 elapsed=672.6 ETA=1073.7s Success
+SAC 7781/20000 ep=81 len=78 return=6.955 avg10=7.048 WP=4 wins=97.53% unsafe=1 timeout=1 updates=7269 elapsed=680.2 ETA=1068.1s Success
+SAC 7800/20000 ep=82 len=19 return=0.121 avg10=7.048 WP=1 wins=97.53% unsafe=1 timeout=1 updates=7288 elapsed=682.0 ETA=1066.7s 
+SAC 7856/20000 ep=82 len=75 return=7.388 avg10=7.065 WP=4 wins=97.56% unsafe=1 timeout=1 updates=7344 elapsed=687.5 ETA=1062.7s Success
+SAC 7900/20000 ep=83 len=44 return=1.672 avg10=7.065 WP=2 wins=97.56% unsafe=1 timeout=1 updates=7388 elapsed=691.9 ETA=1059.7s 
+SAC 7929/20000 ep=83 len=73 return=7.550 avg10=7.180 WP=4 wins=97.59% unsafe=1 timeout=1 updates=7417 elapsed=694.8 ETA=1057.7s Success
+SAC 8000/20000 ep=84 len=71 return=3.262 avg10=7.180 WP=3 wins=97.59% unsafe=1 timeout=1 updates=7488 elapsed=701.8 ETA=1052.6s 
+Saved results/checkpoints/SAC_08000.mat
+SAC 8001/20000 ep=84 len=72 return=7.630 avg10=7.301 WP=4 wins=97.62% unsafe=1 timeout=1 updates=7489 elapsed=707.7 ETA=1061.3s Success
+SAC 8079/20000 ep=85 len=78 return=7.007 avg10=7.271 WP=4 wins=97.65% unsafe=1 timeout=1 updates=7567 elapsed=715.4 ETA=1055.7s Success
+SAC 8100/20000 ep=86 len=21 return=0.276 avg10=7.271 WP=1 wins=97.65% unsafe=1 timeout=1 updates=7588 elapsed=717.5 ETA=1054.1s 
+SAC 8157/20000 ep=86 len=78 return=7.169 avg10=7.236 WP=4 wins=97.67% unsafe=1 timeout=1 updates=7645 elapsed=723.5 ETA=1050.5s Success
+SAC 8200/20000 ep=87 len=43 return=2.092 avg10=7.236 WP=2 wins=97.67% unsafe=1 timeout=1 updates=7688 elapsed=727.6 ETA=1047.1s 
+SAC 8238/20000 ep=87 len=81 return=6.855 avg10=7.207 WP=4 wins=97.70% unsafe=1 timeout=1 updates=7726 elapsed=731.3 ETA=1044.2s Success
+SAC 8300/20000 ep=88 len=62 return=1.934 avg10=7.207 WP=3 wins=97.70% unsafe=1 timeout=1 updates=7788 elapsed=737.9 ETA=1040.2s 
+SAC 8311/20000 ep=88 len=73 return=7.383 avg10=7.222 WP=4 wins=97.73% unsafe=1 timeout=1 updates=7799 elapsed=739.2 ETA=1039.7s Success
+SAC 8382/20000 ep=89 len=71 return=7.477 avg10=7.239 WP=4 wins=97.75% unsafe=1 timeout=1 updates=7870 elapsed=746.6 ETA=1034.9s Success
+SAC 8400/20000 ep=90 len=18 return=0.275 avg10=7.239 WP=1 wins=97.75% unsafe=1 timeout=1 updates=7888 elapsed=748.4 ETA=1033.5s 
+SAC 8472/20000 ep=90 len=90 return=6.130 avg10=7.154 WP=4 wins=97.78% unsafe=1 timeout=1 updates=7960 elapsed=755.4 ETA=1027.9s Success
+SAC 8500/20000 ep=91 len=28 return=2.295 avg10=7.154 WP=1 wins=97.78% unsafe=1 timeout=1 updates=7988 elapsed=758.1 ETA=1025.7s 
+SAC 8600/20000 ep=91 len=128 return=-2.298 avg10=7.154 WP=3 wins=97.78% unsafe=1 timeout=1 updates=8088 elapsed=768.6 ETA=1018.8s 
+SAC 8630/20000 ep=91 len=158 return=2.036 avg10=6.663 WP=4 wins=97.80% unsafe=1 timeout=1 updates=8118 elapsed=771.9 ETA=1016.9s Success
+SAC 8700/20000 ep=92 len=70 return=1.211 avg10=6.663 WP=3 wins=97.80% unsafe=1 timeout=1 updates=8188 elapsed=779.1 ETA=1011.9s 
+SAC 8711/20000 ep=92 len=81 return=6.781 avg10=6.602 WP=4 wins=97.83% unsafe=1 timeout=1 updates=8199 elapsed=780.2 ETA=1011.1s Success
+SAC 8798/20000 ep=93 len=87 return=6.646 avg10=6.512 WP=4 wins=97.85% unsafe=1 timeout=1 updates=8286 elapsed=789.0 ETA=1004.6s Success
+SAC 8800/20000 ep=94 len=2 return=0.158 avg10=6.512 WP=0 wins=97.85% unsafe=1 timeout=1 updates=8288 elapsed=789.2 ETA=1004.4s 
+SAC 8874/20000 ep=94 len=76 return=7.514 avg10=6.500 WP=4 wins=97.87% unsafe=1 timeout=1 updates=8362 elapsed=797.3 ETA=999.6s Success
+SAC 8900/20000 ep=95 len=26 return=1.438 avg10=6.500 WP=1 wins=97.87% unsafe=1 timeout=1 updates=8388 elapsed=799.8 ETA=997.5s 
+SAC 8949/20000 ep=95 len=75 return=7.578 avg10=6.557 WP=4 wins=97.89% unsafe=1 timeout=1 updates=8437 elapsed=804.6 ETA=993.6s Success
+SAC 9000/20000 ep=96 len=51 return=3.119 avg10=6.557 WP=2 wins=97.89% unsafe=1 timeout=1 updates=8488 elapsed=809.7 ETA=989.6s 
+SAC 9027/20000 ep=96 len=78 return=7.369 avg10=6.577 WP=4 wins=97.92% unsafe=1 timeout=1 updates=8515 elapsed=813.0 ETA=988.2s Success
+SAC 9100/20000 ep=97 len=73 return=1.343 avg10=6.577 WP=3 wins=97.92% unsafe=1 timeout=1 updates=8588 elapsed=820.0 ETA=982.1s 
+SAC 9200/20000 ep=97 len=173 return=-11.070 avg10=6.577 WP=3 wins=97.92% unsafe=1 timeout=1 updates=8688 elapsed=829.6 ETA=973.9s 
+SAC 9228/20000 ep=97 len=201 return=-37.664 avg10=2.125 WP=3 wins=96.91% unsafe=2 timeout=1 updates=8716 elapsed=832.4 ETA=971.6s Self-collision
+SAC 9300/20000 ep=98 len=72 return=0.590 avg10=2.125 WP=3 wins=96.91% unsafe=2 timeout=1 updates=8788 elapsed=839.2 ETA=965.6s 
+SAC 9314/20000 ep=98 len=86 return=6.155 avg10=2.002 WP=4 wins=96.94% unsafe=2 timeout=1 updates=8802 elapsed=840.6 ETA=964.4s Success
+SAC 9400/20000 ep=99 len=86 return=-0.068 avg10=2.002 WP=3 wins=96.94% unsafe=2 timeout=1 updates=8888 elapsed=848.9 ETA=957.2s 
+SAC 9500/20000 ep=99 len=186 return=-19.876 avg10=2.002 WP=3 wins=96.94% unsafe=2 timeout=1 updates=8988 elapsed=858.5 ETA=948.9s 
+SAC 9556/20000 ep=99 len=242 return=-50.475 avg10=-3.793 WP=3 wins=95.96% unsafe=3 timeout=1 updates=9044 elapsed=864.1 ETA=944.4s Self-collision
+SAC 9600/20000 ep=100 len=44 return=2.952 avg10=-3.793 WP=2 wins=95.96% unsafe=3 timeout=1 updates=9088 elapsed=869.4 ETA=941.9s 
+SAC 9700/20000 ep=100 len=144 return=-14.755 avg10=-3.793 WP=3 wins=95.96% unsafe=3 timeout=1 updates=9188 elapsed=878.8 ETA=933.1s 
+SAC 9800/20000 ep=100 len=244 return=-32.349 avg10=-3.793 WP=3 wins=95.96% unsafe=3 timeout=1 updates=9288 elapsed=887.6 ETA=923.9s 
+SAC 9807/20000 ep=100 len=251 return=-53.693 avg10=-9.775 WP=3 wins=95.00% unsafe=4 timeout=1 updates=9295 elapsed=888.3 ETA=923.3s Self-collision
+SAC 9900/20000 ep=101 len=93 return=0.099 avg10=-9.775 WP=3 wins=95.00% unsafe=4 timeout=1 updates=9388 elapsed=896.6 ETA=914.8s 
+SAC 9909/20000 ep=101 len=102 return=5.346 avg10=-9.444 WP=4 wins=95.05% unsafe=4 timeout=1 updates=9397 elapsed=897.5 ETA=913.9s Success
+SAC 10000/20000 ep=102 len=91 return=-0.320 avg10=-9.444 WP=3 wins=95.05% unsafe=4 timeout=1 updates=9488 elapsed=905.8 ETA=905.8s 
+Saved results/checkpoints/SAC_10000.mat
+SAC 10100/20000 ep=102 len=191 return=-13.482 avg10=-9.444 WP=3 wins=95.05% unsafe=4 timeout=1 updates=9588 elapsed=922.3 ETA=904.0s 
+SAC 10200/20000 ep=102 len=291 return=-33.156 avg10=-9.444 WP=3 wins=95.05% unsafe=4 timeout=1 updates=9688 elapsed=934.1 ETA=897.5s 
+SAC 10211/20000 ep=102 len=302 return=-54.517 avg10=-15.574 WP=3 wins=94.12% unsafe=5 timeout=1 updates=9699 elapsed=935.2 ETA=896.6s Joint limit violation
+SAC 10300/20000 ep=103 len=89 return=-0.218 avg10=-15.574 WP=3 wins=94.12% unsafe=5 timeout=1 updates=9788 elapsed=945.0 ETA=889.9s 
+SAC 10340/20000 ep=103 len=129 return=2.974 avg10=-15.941 WP=4 wins=94.17% unsafe=5 timeout=1 updates=9828 elapsed=948.8 ETA=886.4s Success
+SAC 10400/20000 ep=104 len=60 return=1.946 avg10=-15.941 WP=3 wins=94.17% unsafe=5 timeout=1 updates=9888 elapsed=954.9 ETA=881.4s 
+SAC 10442/20000 ep=104 len=102 return=5.484 avg10=-16.144 WP=4 wins=94.23% unsafe=5 timeout=1 updates=9930 elapsed=958.6 ETA=877.5s Success
+SAC 10500/20000 ep=105 len=58 return=1.800 avg10=-16.144 WP=3 wins=94.23% unsafe=5 timeout=1 updates=9988 elapsed=963.9 ETA=872.1s 
+SAC 10568/20000 ep=105 len=126 return=3.404 avg10=-16.562 WP=4 wins=94.29% unsafe=5 timeout=1 updates=10056 elapsed=969.8 ETA=865.5s Success
+SAC 10600/20000 ep=106 len=32 return=2.539 avg10=-16.562 WP=1 wins=94.29% unsafe=5 timeout=1 updates=10088 elapsed=972.5 ETA=862.4s 
+SAC 10698/20000 ep=106 len=130 return=3.208 avg10=-16.978 WP=4 wins=94.34% unsafe=5 timeout=1 updates=10186 elapsed=980.7 ETA=852.7s Success
+SAC 10700/20000 ep=107 len=2 return=0.215 avg10=-16.978 WP=0 wins=94.34% unsafe=5 timeout=1 updates=10188 elapsed=980.9 ETA=852.5s 
+SAC 10800/20000 ep=107 len=102 return=-2.652 avg10=-16.978 WP=3 wins=94.34% unsafe=5 timeout=1 updates=10288 elapsed=989.7 ETA=843.1s 
+SAC 10826/20000 ep=107 len=128 return=2.153 avg10=-12.996 WP=4 wins=94.39% unsafe=5 timeout=1 updates=10314 elapsed=992.0 ETA=840.6s Success
+SAC 10900/20000 ep=108 len=74 return=0.657 avg10=-12.996 WP=3 wins=94.39% unsafe=5 timeout=1 updates=10388 elapsed=998.0 ETA=833.2s 
+SAC 10922/20000 ep=108 len=96 return=5.673 avg10=-13.044 WP=4 wins=94.44% unsafe=5 timeout=1 updates=10410 elapsed=999.9 ETA=831.1s Success
+SAC 11000/20000 ep=109 len=78 return=0.135 avg10=-13.044 WP=3 wins=94.44% unsafe=5 timeout=1 updates=10488 elapsed=1006.3 ETA=823.3s 
+SAC 11100/20000 ep=109 len=178 return=-17.904 avg10=-13.044 WP=3 wins=94.44% unsafe=5 timeout=1 updates=10588 elapsed=1014.5 ETA=813.4s 
+SAC 11200/20000 ep=109 len=278 return=-35.282 avg10=-13.044 WP=3 wins=94.44% unsafe=5 timeout=1 updates=10688 elapsed=1022.4 ETA=803.3s 
+SAC 11288/20000 ep=109 len=366 return=-68.442 avg10=-14.841 WP=3 wins=93.58% unsafe=6 timeout=1 updates=10776 elapsed=1029.7 ETA=794.7s Joint limit violation
+SAC 11300/20000 ep=110 len=12 return=2.567 avg10=-14.841 WP=0 wins=93.58% unsafe=6 timeout=1 updates=10788 elapsed=1030.6 ETA=793.5s 
+SAC 11361/20000 ep=110 len=73 return=7.752 avg10=-8.696 WP=4 wins=93.64% unsafe=6 timeout=1 updates=10849 elapsed=1035.7 ETA=787.6s Success
+SAC 11400/20000 ep=111 len=39 return=2.416 avg10=-8.696 WP=2 wins=93.64% unsafe=6 timeout=1 updates=10888 elapsed=1038.9 ETA=783.7s 
+SAC 11437/20000 ep=111 len=76 return=7.130 avg10=-8.518 WP=4 wins=93.69% unsafe=6 timeout=1 updates=10925 elapsed=1041.9 ETA=780.1s Success
+SAC 11500/20000 ep=112 len=63 return=1.704 avg10=-8.518 WP=3 wins=93.69% unsafe=6 timeout=1 updates=10988 elapsed=1046.9 ETA=773.8s 
+SAC 11513/20000 ep=112 len=76 return=7.310 avg10=-2.335 WP=4 wins=93.75% unsafe=6 timeout=1 updates=11001 elapsed=1048.2 ETA=772.7s Success
+SAC 11586/20000 ep=113 len=73 return=7.695 avg10=-1.863 WP=4 wins=93.81% unsafe=6 timeout=1 updates=11074 elapsed=1054.4 ETA=765.7s Success
+SAC 11600/20000 ep=114 len=14 return=2.401 avg10=-1.863 WP=0 wins=93.81% unsafe=6 timeout=1 updates=11088 elapsed=1055.5 ETA=764.3s 
+SAC 11658/20000 ep=114 len=72 return=7.892 avg10=-1.622 WP=4 wins=93.86% unsafe=6 timeout=1 updates=11146 elapsed=1060.3 ETA=758.7s Success
+SAC 11700/20000 ep=115 len=42 return=2.429 avg10=-1.622 WP=2 wins=93.86% unsafe=6 timeout=1 updates=11188 elapsed=1063.7 ETA=754.6s 
+SAC 11728/20000 ep=115 len=70 return=8.053 avg10=-1.157 WP=4 wins=93.91% unsafe=6 timeout=1 updates=11216 elapsed=1066.1 ETA=751.9s Success
+SAC 11800/20000 ep=116 len=72 return=3.549 avg10=-1.157 WP=3 wins=93.91% unsafe=6 timeout=1 updates=11288 elapsed=1072.0 ETA=745.0s 
+SAC 11802/20000 ep=116 len=74 return=7.797 avg10=-0.698 WP=4 wins=93.97% unsafe=6 timeout=1 updates=11290 elapsed=1072.2 ETA=744.8s Success
+SAC 11875/20000 ep=117 len=73 return=7.763 avg10=-0.137 WP=4 wins=94.02% unsafe=6 timeout=1 updates=11363 elapsed=1078.0 ETA=737.6s Success
+SAC 11900/20000 ep=118 len=25 return=1.178 avg10=-0.137 WP=1 wins=94.02% unsafe=6 timeout=1 updates=11388 elapsed=1080.1 ETA=735.2s 
+SAC 11947/20000 ep=118 len=72 return=7.885 avg10=0.084 WP=4 wins=94.07% unsafe=6 timeout=1 updates=11435 elapsed=1084.0 ETA=730.7s Success
+SAC 12000/20000 ep=119 len=53 return=1.655 avg10=0.084 WP=3 wins=94.07% unsafe=6 timeout=1 updates=11488 elapsed=1088.3 ETA=725.5s 
+Saved results/checkpoints/SAC_12000.mat
+SAC 12017/20000 ep=119 len=70 return=7.848 avg10=7.713 WP=4 wins=94.12% unsafe=6 timeout=1 updates=11505 elapsed=1096.7 ETA=728.6s Success
+SAC 12086/20000 ep=120 len=69 return=8.089 avg10=7.746 WP=4 wins=94.17% unsafe=6 timeout=1 updates=11574 elapsed=1102.6 ETA=722.0s Success
+SAC 12100/20000 ep=121 len=14 return=2.566 avg10=7.746 WP=0 wins=94.17% unsafe=6 timeout=1 updates=11588 elapsed=1104.0 ETA=720.8s 
+SAC 12154/20000 ep=121 len=68 return=8.223 avg10=7.856 WP=4 wins=94.21% unsafe=6 timeout=1 updates=11642 elapsed=1108.4 ETA=715.5s Success
+SAC 12200/20000 ep=122 len=46 return=3.230 avg10=7.856 WP=2 wins=94.21% unsafe=6 timeout=1 updates=11688 elapsed=1112.0 ETA=711.0s 
+SAC 12222/20000 ep=122 len=68 return=8.198 avg10=7.945 WP=4 wins=94.26% unsafe=6 timeout=1 updates=11710 elapsed=1113.8 ETA=708.8s Success
+SAC 12294/20000 ep=123 len=72 return=7.835 avg10=7.958 WP=4 wins=94.31% unsafe=6 timeout=1 updates=11782 elapsed=1119.8 ETA=701.9s Success
+SAC 12300/20000 ep=124 len=6 return=1.071 avg10=7.958 WP=0 wins=94.31% unsafe=6 timeout=1 updates=11788 elapsed=1120.3 ETA=701.3s 
+SAC 12361/20000 ep=124 len=67 return=8.258 avg10=7.995 WP=4 wins=94.35% unsafe=6 timeout=1 updates=11849 elapsed=1125.1 ETA=695.3s Success
+SAC 12400/20000 ep=125 len=39 return=1.858 avg10=7.995 WP=2 wins=94.35% unsafe=6 timeout=1 updates=11888 elapsed=1128.5 ETA=691.6s 
+SAC 12428/20000 ep=125 len=67 return=8.163 avg10=8.006 WP=4 wins=94.40% unsafe=6 timeout=1 updates=11916 elapsed=1130.8 ETA=689.0s Success
+SAC 12494/20000 ep=126 len=66 return=8.304 avg10=8.057 WP=4 wins=94.44% unsafe=6 timeout=1 updates=11982 elapsed=1136.7 ETA=682.9s Success
+SAC 12500/20000 ep=127 len=6 return=1.224 avg10=8.057 WP=0 wins=94.44% unsafe=6 timeout=1 updates=11988 elapsed=1137.2 ETA=682.3s 
+SAC 12559/20000 ep=127 len=65 return=8.359 avg10=8.116 WP=4 wins=94.49% unsafe=6 timeout=1 updates=12047 elapsed=1142.8 ETA=677.1s Success
+SAC 12600/20000 ep=128 len=41 return=1.991 avg10=8.116 WP=2 wins=94.49% unsafe=6 timeout=1 updates=12088 elapsed=1146.1 ETA=673.1s 
+SAC 12626/20000 ep=128 len=67 return=8.244 avg10=8.152 WP=4 wins=94.53% unsafe=6 timeout=1 updates=12114 elapsed=1148.5 ETA=670.8s Success
+SAC 12690/20000 ep=129 len=64 return=8.471 avg10=8.214 WP=4 wins=94.57% unsafe=6 timeout=1 updates=12178 elapsed=1154.1 ETA=664.8s Success
+SAC 12700/20000 ep=130 len=10 return=2.055 avg10=8.214 WP=0 wins=94.57% unsafe=6 timeout=1 updates=12188 elapsed=1154.9 ETA=663.8s 
+SAC 12755/20000 ep=130 len=65 return=8.421 avg10=8.247 WP=4 wins=94.62% unsafe=6 timeout=1 updates=12243 elapsed=1159.4 ETA=658.5s Success
+SAC 12800/20000 ep=131 len=45 return=3.207 avg10=8.247 WP=2 wins=94.62% unsafe=6 timeout=1 updates=12288 elapsed=1163.0 ETA=654.2s 
+SAC 12820/20000 ep=131 len=65 return=8.584 avg10=8.284 WP=4 wins=94.66% unsafe=6 timeout=1 updates=12308 elapsed=1164.9 ETA=652.4s Success
+SAC 12886/20000 ep=132 len=66 return=8.435 avg10=8.307 WP=4 wins=94.70% unsafe=6 timeout=1 updates=12374 elapsed=1171.4 ETA=646.7s Success
+SAC 12900/20000 ep=133 len=14 return=2.444 avg10=8.307 WP=0 wins=94.70% unsafe=6 timeout=1 updates=12388 elapsed=1172.6 ETA=645.4s 
+SAC 12952/20000 ep=133 len=66 return=8.356 avg10=8.359 WP=4 wins=94.74% unsafe=6 timeout=1 updates=12440 elapsed=1176.7 ETA=640.3s Success
+SAC 13000/20000 ep=134 len=48 return=2.805 avg10=8.359 WP=2 wins=94.74% unsafe=6 timeout=1 updates=12488 elapsed=1180.7 ETA=635.8s 
+SAC 13017/20000 ep=134 len=65 return=8.343 avg10=8.368 WP=4 wins=94.78% unsafe=6 timeout=1 updates=12505 elapsed=1182.3 ETA=634.2s Success
+SAC 13086/20000 ep=135 len=69 return=8.014 avg10=8.353 WP=4 wins=94.81% unsafe=6 timeout=1 updates=12574 elapsed=1187.7 ETA=627.5s Success
+SAC 13100/20000 ep=136 len=14 return=2.013 avg10=8.353 WP=0 wins=94.81% unsafe=6 timeout=1 updates=12588 elapsed=1188.9 ETA=626.2s 
+SAC 13152/20000 ep=136 len=66 return=8.097 avg10=8.332 WP=4 wins=94.85% unsafe=6 timeout=1 updates=12640 elapsed=1192.9 ETA=621.1s Success
+SAC 13200/20000 ep=137 len=48 return=2.827 avg10=8.332 WP=2 wins=94.85% unsafe=6 timeout=1 updates=12688 elapsed=1197.0 ETA=616.6s 
+SAC 13219/20000 ep=137 len=67 return=8.203 avg10=8.317 WP=4 wins=94.89% unsafe=6 timeout=1 updates=12707 elapsed=1198.5 ETA=614.8s Success
+SAC 13284/20000 ep=138 len=65 return=8.327 avg10=8.325 WP=4 wins=94.93% unsafe=6 timeout=1 updates=12772 elapsed=1204.0 ETA=608.7s Success
+SAC 13300/20000 ep=139 len=16 return=0.242 avg10=8.325 WP=1 wins=94.93% unsafe=6 timeout=1 updates=12788 elapsed=1205.3 ETA=607.2s 
+SAC 13350/20000 ep=139 len=66 return=8.273 avg10=8.305 WP=4 wins=94.96% unsafe=6 timeout=1 updates=12838 elapsed=1209.2 ETA=602.4s Success
+SAC 13400/20000 ep=140 len=50 return=1.689 avg10=8.305 WP=3 wins=94.96% unsafe=6 timeout=1 updates=12888 elapsed=1213.2 ETA=597.6s 
+SAC 13416/20000 ep=140 len=66 return=8.218 avg10=8.285 WP=4 wins=95.00% unsafe=6 timeout=1 updates=12904 elapsed=1214.6 ETA=596.1s Success
+SAC 13483/20000 ep=141 len=67 return=8.029 avg10=8.229 WP=4 wins=95.04% unsafe=6 timeout=1 updates=12971 elapsed=1220.4 ETA=589.9s Success
+SAC 13500/20000 ep=142 len=17 return=0.227 avg10=8.229 WP=1 wins=95.04% unsafe=6 timeout=1 updates=12988 elapsed=1221.9 ETA=588.3s 
+SAC 13550/20000 ep=142 len=67 return=8.060 avg10=8.192 WP=4 wins=95.07% unsafe=6 timeout=1 updates=13038 elapsed=1227.0 ETA=584.1s Success
+SAC 13600/20000 ep=143 len=50 return=2.115 avg10=8.192 WP=3 wins=95.07% unsafe=6 timeout=1 updates=13088 elapsed=1231.2 ETA=579.4s 
+SAC 13615/20000 ep=143 len=65 return=8.401 avg10=8.197 WP=4 wins=95.10% unsafe=6 timeout=1 updates=13103 elapsed=1232.4 ETA=578.0s Success
+SAC 13680/20000 ep=144 len=65 return=8.430 avg10=8.205 WP=4 wins=95.14% unsafe=6 timeout=1 updates=13168 elapsed=1237.9 ETA=571.9s Success
+SAC 13700/20000 ep=145 len=20 return=0.509 avg10=8.205 WP=1 wins=95.14% unsafe=6 timeout=1 updates=13188 elapsed=1239.5 ETA=570.0s 
+SAC 13747/20000 ep=145 len=67 return=8.183 avg10=8.222 WP=4 wins=95.17% unsafe=6 timeout=1 updates=13235 elapsed=1243.2 ETA=565.5s Success
+SAC 13800/20000 ep=146 len=53 return=1.512 avg10=8.222 WP=3 wins=95.17% unsafe=6 timeout=1 updates=13288 elapsed=1247.4 ETA=560.4s 
+SAC 13816/20000 ep=146 len=69 return=7.782 avg10=8.191 WP=4 wins=95.21% unsafe=6 timeout=1 updates=13304 elapsed=1248.7 ETA=558.9s Success
+SAC 13882/20000 ep=147 len=66 return=8.343 avg10=8.205 WP=4 wins=95.24% unsafe=6 timeout=1 updates=13370 elapsed=1254.0 ETA=552.6s Success
+SAC 13900/20000 ep=148 len=18 return=0.368 avg10=8.205 WP=1 wins=95.24% unsafe=6 timeout=1 updates=13388 elapsed=1255.6 ETA=551.0s 
+SAC 13949/20000 ep=148 len=67 return=8.178 avg10=8.190 WP=4 wins=95.27% unsafe=6 timeout=1 updates=13437 elapsed=1260.5 ETA=546.8s Success
+SAC 14000/20000 ep=149 len=51 return=1.641 avg10=8.190 WP=3 wins=95.27% unsafe=6 timeout=1 updates=13488 elapsed=1264.8 ETA=542.1s 
+Saved results/checkpoints/SAC_14000.mat
+SAC 14017/20000 ep=149 len=68 return=7.902 avg10=8.153 WP=4 wins=95.30% unsafe=6 timeout=1 updates=13505 elapsed=1274.3 ETA=543.9s Success
+SAC 14082/20000 ep=150 len=65 return=8.360 avg10=8.167 WP=4 wins=95.33% unsafe=6 timeout=1 updates=13570 elapsed=1279.4 ETA=537.7s Success
+SAC 14100/20000 ep=151 len=18 return=0.323 avg10=8.167 WP=1 wins=95.33% unsafe=6 timeout=1 updates=13588 elapsed=1280.9 ETA=536.0s 
+SAC 14155/20000 ep=151 len=73 return=7.295 avg10=8.094 WP=4 wins=95.36% unsafe=6 timeout=1 updates=13643 elapsed=1285.2 ETA=530.7s Success
+SAC 14200/20000 ep=152 len=45 return=2.603 avg10=8.094 WP=2 wins=95.36% unsafe=6 timeout=1 updates=13688 elapsed=1289.6 ETA=526.7s 
+SAC 14224/20000 ep=152 len=69 return=8.009 avg10=8.088 WP=4 wins=95.39% unsafe=6 timeout=1 updates=13712 elapsed=1291.9 ETA=524.6s Success
+SAC 14295/20000 ep=153 len=71 return=7.659 avg10=8.014 WP=4 wins=95.42% unsafe=6 timeout=1 updates=13783 elapsed=1301.3 ETA=519.3s Success
+SAC 14300/20000 ep=154 len=5 return=0.930 avg10=8.014 WP=0 wins=95.42% unsafe=6 timeout=1 updates=13788 elapsed=1301.7 ETA=518.9s 
+SAC 14371/20000 ep=154 len=76 return=7.326 avg10=7.904 WP=4 wins=95.45% unsafe=6 timeout=1 updates=13859 elapsed=1307.4 ETA=512.1s Success
+SAC 14400/20000 ep=155 len=29 return=2.258 avg10=7.904 WP=1 wins=95.45% unsafe=6 timeout=1 updates=13888 elapsed=1309.9 ETA=509.4s 
+SAC 14454/20000 ep=155 len=83 return=6.583 avg10=7.744 WP=4 wins=95.48% unsafe=6 timeout=1 updates=13942 elapsed=1314.6 ETA=504.4s Success
+SAC 14500/20000 ep=156 len=46 return=3.057 avg10=7.744 WP=2 wins=95.48% unsafe=6 timeout=1 updates=13988 elapsed=1318.2 ETA=500.0s 
+SAC 14550/20000 ep=156 len=96 return=5.079 avg10=7.473 WP=4 wins=95.51% unsafe=6 timeout=1 updates=14038 elapsed=1322.3 ETA=495.3s Success
+SAC 14600/20000 ep=157 len=50 return=1.809 avg10=7.473 WP=3 wins=95.51% unsafe=6 timeout=1 updates=14088 elapsed=1326.3 ETA=490.5s 
+SAC 14700/20000 ep=157 len=150 return=-15.124 avg10=7.473 WP=3 wins=95.51% unsafe=6 timeout=1 updates=14188 elapsed=1334.6 ETA=481.2s 
+SAC 14800/20000 ep=157 len=250 return=-29.844 avg10=7.473 WP=3 wins=95.51% unsafe=6 timeout=1 updates=14288 elapsed=1342.3 ETA=471.6s 
+SAC 14900/20000 ep=157 len=350 return=-48.258 avg10=7.473 WP=3 wins=95.51% unsafe=6 timeout=1 updates=14388 elapsed=1349.8 ETA=462.0s 
+SAC 14913/20000 ep=157 len=363 return=-70.768 avg10=-0.438 WP=3 wins=94.90% unsafe=7 timeout=1 updates=14401 elapsed=1350.9 ETA=460.8s Joint limit violation
+SAC 15000/20000 ep=158 len=87 return=-15.665 avg10=-0.438 WP=0 wins=94.90% unsafe=7 timeout=1 updates=14488 elapsed=1357.8 ETA=452.6s 
+SAC 15048/20000 ep=158 len=135 return=-40.934 avg10=-5.349 WP=0 wins=94.30% unsafe=8 timeout=1 updates=14536 elapsed=1362.7 ETA=448.4s Joint limit violation
+SAC 15100/20000 ep=159 len=52 return=-8.710 avg10=-5.349 WP=0 wins=94.30% unsafe=8 timeout=1 updates=14588 elapsed=1366.9 ETA=443.6s 
+SAC 15200/20000 ep=159 len=152 return=-25.540 avg10=-5.349 WP=0 wins=94.30% unsafe=8 timeout=1 updates=14688 elapsed=1375.1 ETA=434.2s 
+SAC 15300/20000 ep=159 len=252 return=-38.858 avg10=-5.349 WP=0 wins=94.30% unsafe=8 timeout=1 updates=14788 elapsed=1382.6 ETA=424.7s 
+SAC 15400/20000 ep=159 len=352 return=-54.296 avg10=-5.349 WP=0 wins=94.30% unsafe=8 timeout=1 updates=14888 elapsed=1390.2 ETA=415.2s 
+SAC 15419/20000 ep=159 len=371 return=-76.111 avg10=-13.750 WP=0 wins=93.71% unsafe=9 timeout=1 updates=14907 elapsed=1391.6 ETA=413.4s Joint limit violation
+SAC 15500/20000 ep=160 len=81 return=-9.473 avg10=-13.750 WP=2 wins=93.71% unsafe=9 timeout=1 updates=14988 elapsed=1397.8 ETA=405.8s 
+SAC 15595/20000 ep=160 len=176 return=-44.764 avg10=-19.063 WP=2 wins=93.12% unsafe=10 timeout=1 updates=15083 elapsed=1406.0 ETA=397.2s Uncertified motion
+SAC 15600/20000 ep=161 len=5 return=0.777 avg10=-19.063 WP=0 wins=93.12% unsafe=10 timeout=1 updates=15088 elapsed=1406.4 ETA=396.7s 
+SAC 15700/20000 ep=161 len=105 return=-12.892 avg10=-19.063 WP=2 wins=93.12% unsafe=10 timeout=1 updates=15188 elapsed=1414.0 ETA=387.3s 
+SAC 15800/20000 ep=161 len=205 return=-30.568 avg10=-19.063 WP=2 wins=93.12% unsafe=10 timeout=1 updates=15288 elapsed=1421.6 ETA=377.9s 
+SAC 15834/20000 ep=161 len=239 return=-55.590 avg10=-25.351 WP=2 wins=92.55% unsafe=11 timeout=1 updates=15322 elapsed=1424.3 ETA=374.7s Self-collision
+SAC 15900/20000 ep=162 len=66 return=-5.447 avg10=-25.351 WP=2 wins=92.55% unsafe=11 timeout=1 updates=15388 elapsed=1429.3 ETA=368.6s 
+SAC 16000/20000 ep=162 len=166 return=-23.946 avg10=-25.351 WP=2 wins=92.55% unsafe=11 timeout=1 updates=15488 elapsed=1436.9 ETA=359.2s 
+Saved results/checkpoints/SAC_16000.mat
+SAC 16100/20000 ep=162 len=266 return=-39.752 avg10=-25.351 WP=2 wins=92.55% unsafe=11 timeout=1 updates=15588 elapsed=1454.7 ETA=352.4s 
+SAC 16144/20000 ep=162 len=310 return=-66.281 avg10=-32.780 WP=2 wins=91.98% unsafe=12 timeout=1 updates=15632 elapsed=1458.3 ETA=348.3s Self-collision
+SAC 16200/20000 ep=163 len=56 return=-3.148 avg10=-32.780 WP=2 wins=91.98% unsafe=12 timeout=1 updates=15688 elapsed=1462.8 ETA=343.1s 
+SAC 16300/20000 ep=163 len=156 return=-22.200 avg10=-32.780 WP=2 wins=91.98% unsafe=12 timeout=1 updates=15788 elapsed=1471.3 ETA=334.0s 
+SAC 16400/20000 ep=163 len=256 return=-38.852 avg10=-32.780 WP=2 wins=91.98% unsafe=12 timeout=1 updates=15888 elapsed=1479.0 ETA=324.7s 
+SAC 16413/20000 ep=163 len=269 return=-62.213 avg10=-39.767 WP=2 wins=91.41% unsafe=13 timeout=1 updates=15901 elapsed=1481.0 ETA=323.7s Uncertified motion
+SAC 16500/20000 ep=164 len=87 return=-9.055 avg10=-39.767 WP=2 wins=91.41% unsafe=13 timeout=1 updates=15988 elapsed=1487.9 ETA=315.6s 
+SAC 16600/20000 ep=164 len=187 return=-26.522 avg10=-39.767 WP=2 wins=91.41% unsafe=13 timeout=1 updates=16088 elapsed=1495.8 ETA=306.4s 
+SAC 16700/20000 ep=164 len=287 return=-43.252 avg10=-39.767 WP=2 wins=91.41% unsafe=13 timeout=1 updates=16188 elapsed=1503.5 ETA=297.1s 
+SAC 16742/20000 ep=164 len=329 return=-69.972 avg10=-47.497 WP=2 wins=90.85% unsafe=14 timeout=1 updates=16230 elapsed=1506.6 ETA=293.2s Joint limit violation
+SAC 16800/20000 ep=165 len=58 return=1.103 avg10=-47.497 WP=3 wins=90.85% unsafe=14 timeout=1 updates=16288 elapsed=1511.0 ETA=287.8s 
+SAC 16900/20000 ep=165 len=158 return=-19.385 avg10=-47.497 WP=3 wins=90.85% unsafe=14 timeout=1 updates=16388 elapsed=1518.5 ETA=278.5s 
+SAC 16973/20000 ep=165 len=231 return=-51.855 avg10=-53.341 WP=3 wins=90.30% unsafe=15 timeout=1 updates=16461 elapsed=1524.5 ETA=271.9s Self-collision
+SAC 17000/20000 ep=166 len=27 return=1.934 avg10=-53.341 WP=1 wins=90.30% unsafe=15 timeout=1 updates=16488 elapsed=1526.8 ETA=269.4s 
+SAC 17100/20000 ep=166 len=127 return=-5.209 avg10=-53.341 WP=2 wins=90.30% unsafe=15 timeout=1 updates=16588 elapsed=1535.0 ETA=260.3s 
+SAC 17189/20000 ep=166 len=216 return=-43.978 avg10=-58.246 WP=2 wins=89.76% unsafe=16 timeout=1 updates=16677 elapsed=1542.1 ETA=252.2s Uncertified motion
+SAC 17200/20000 ep=167 len=11 return=2.140 avg10=-58.246 WP=0 wins=89.76% unsafe=16 timeout=1 updates=16688 elapsed=1543.0 ETA=251.2s 
+SAC 17300/20000 ep=167 len=111 return=-9.651 avg10=-58.246 WP=2 wins=89.76% unsafe=16 timeout=1 updates=16788 elapsed=1550.6 ETA=242.0s 
+SAC 17400/20000 ep=167 len=211 return=-27.317 avg10=-58.246 WP=2 wins=89.76% unsafe=16 timeout=1 updates=16888 elapsed=1558.4 ETA=232.9s 
+SAC 17493/20000 ep=167 len=304 return=-60.006 avg10=-57.170 WP=2 wins=89.22% unsafe=17 timeout=1 updates=16981 elapsed=1566.4 ETA=224.5s Joint limit violation
+SAC 17500/20000 ep=168 len=7 return=0.764 avg10=-57.170 WP=0 wins=89.22% unsafe=17 timeout=1 updates=16988 elapsed=1567.0 ETA=223.9s 
+SAC 17600/20000 ep=168 len=107 return=-10.542 avg10=-57.170 WP=2 wins=89.22% unsafe=17 timeout=1 updates=17088 elapsed=1575.1 ETA=214.8s 
+SAC 17700/20000 ep=168 len=207 return=-28.141 avg10=-57.170 WP=2 wins=89.22% unsafe=17 timeout=1 updates=17188 elapsed=1583.0 ETA=205.7s 
+SAC 17714/20000 ep=168 len=221 return=-50.022 avg10=-58.079 WP=2 wins=88.69% unsafe=18 timeout=1 updates=17202 elapsed=1584.8 ETA=204.5s Uncertified motion
+SAC 17800/20000 ep=169 len=86 return=-5.653 avg10=-58.079 WP=2 wins=88.69% unsafe=18 timeout=1 updates=17288 elapsed=1591.7 ETA=196.7s 
+SAC 17900/20000 ep=169 len=186 return=-23.878 avg10=-58.079 WP=2 wins=88.69% unsafe=18 timeout=1 updates=17388 elapsed=1599.8 ETA=187.7s 
+SAC 17939/20000 ep=169 len=225 return=-50.571 avg10=-55.525 WP=2 wins=88.17% unsafe=19 timeout=1 updates=17427 elapsed=1602.9 ETA=184.2s Self-collision
+SAC 18000/20000 ep=170 len=61 return=-2.574 avg10=-55.525 WP=2 wins=88.17% unsafe=19 timeout=1 updates=17488 elapsed=1607.8 ETA=178.6s 
+Saved results/checkpoints/SAC_18000.mat
+SAC 18100/20000 ep=170 len=161 return=-21.878 avg10=-55.525 WP=2 wins=88.17% unsafe=19 timeout=1 updates=17588 elapsed=1626.0 ETA=170.7s 
+SAC 18200/20000 ep=170 len=261 return=-39.233 avg10=-55.525 WP=2 wins=88.17% unsafe=19 timeout=1 updates=17688 elapsed=1634.2 ETA=161.6s 
+SAC 18300/20000 ep=170 len=361 return=-53.723 avg10=-55.525 WP=2 wins=88.17% unsafe=19 timeout=1 updates=17788 elapsed=1642.4 ETA=152.6s 
+SAC 18397/20000 ep=170 len=458 return=-87.931 avg10=-59.842 WP=2 wins=87.65% unsafe=20 timeout=1 updates=17885 elapsed=1651.2 ETA=143.9s Joint limit violation
+SAC 18400/20000 ep=171 len=3 return=0.306 avg10=-59.842 WP=0 wins=87.65% unsafe=20 timeout=1 updates=17888 elapsed=1651.5 ETA=143.6s 
+SAC 18500/20000 ep=171 len=103 return=-10.313 avg10=-59.842 WP=2 wins=87.65% unsafe=20 timeout=1 updates=17988 elapsed=1660.9 ETA=134.7s 
+SAC 18559/20000 ep=171 len=162 return=-42.827 avg10=-58.566 WP=2 wins=87.13% unsafe=21 timeout=1 updates=18047 elapsed=1665.9 ETA=129.3s Self-collision
+SAC 18600/20000 ep=172 len=41 return=1.081 avg10=-58.566 WP=2 wins=87.13% unsafe=21 timeout=1 updates=18088 elapsed=1669.7 ETA=125.7s 
+SAC 18700/20000 ep=172 len=141 return=-18.150 avg10=-58.566 WP=2 wins=87.13% unsafe=21 timeout=1 updates=18188 elapsed=1677.9 ETA=116.6s 
+SAC 18764/20000 ep=172 len=205 return=-50.660 avg10=-57.003 WP=2 wins=86.63% unsafe=22 timeout=1 updates=18252 elapsed=1683.5 ETA=110.9s Uncertified motion
+SAC 18800/20000 ep=173 len=36 return=1.555 avg10=-57.003 WP=2 wins=86.63% unsafe=22 timeout=1 updates=18288 elapsed=1686.7 ETA=107.7s 
+SAC 18900/20000 ep=173 len=136 return=-12.972 avg10=-57.003 WP=3 wins=86.63% unsafe=22 timeout=1 updates=18388 elapsed=1694.5 ETA=98.6s 
+SAC 19000/20000 ep=173 len=236 return=-31.423 avg10=-57.003 WP=3 wins=86.63% unsafe=22 timeout=1 updates=18488 elapsed=1702.1 ETA=89.6s 
+SAC 19100/20000 ep=173 len=336 return=-48.232 avg10=-57.003 WP=3 wins=86.63% unsafe=22 timeout=1 updates=18588 elapsed=1710.0 ETA=80.6s 
+SAC 19172/20000 ep=173 len=408 return=-80.069 avg10=-58.789 WP=3 wins=86.13% unsafe=23 timeout=1 updates=18660 elapsed=1716.0 ETA=74.1s Joint limit violation
+SAC 19200/20000 ep=174 len=28 return=2.559 avg10=-58.789 WP=1 wins=86.13% unsafe=23 timeout=1 updates=18688 elapsed=1718.1 ETA=71.6s 
+SAC 19286/20000 ep=174 len=114 return=1.433 avg10=-51.649 WP=4 wins=86.21% unsafe=23 timeout=1 updates=18774 elapsed=1724.7 ETA=63.9s Success
+SAC 19300/20000 ep=175 len=14 return=2.395 avg10=-51.649 WP=0 wins=86.21% unsafe=23 timeout=1 updates=18788 elapsed=1725.7 ETA=62.6s 
+SAC 19384/20000 ep=175 len=98 return=5.154 avg10=-45.948 WP=4 wins=86.29% unsafe=23 timeout=1 updates=18872 elapsed=1732.1 ETA=55.0s Success
+SAC 19400/20000 ep=176 len=16 return=0.256 avg10=-45.948 WP=1 wins=86.29% unsafe=23 timeout=1 updates=18888 elapsed=1733.3 ETA=53.6s 
+SAC 19464/20000 ep=176 len=80 return=6.691 avg10=-40.881 WP=4 wins=86.36% unsafe=23 timeout=1 updates=18952 elapsed=1738.2 ETA=47.9s Success
+SAC 19500/20000 ep=177 len=36 return=1.004 avg10=-40.881 WP=2 wins=86.36% unsafe=23 timeout=1 updates=18988 elapsed=1740.9 ETA=44.6s 
+SAC 19547/20000 ep=177 len=83 return=6.312 avg10=-34.249 WP=4 wins=86.44% unsafe=23 timeout=1 updates=19035 elapsed=1744.7 ETA=40.4s Success
+SAC 19600/20000 ep=178 len=53 return=2.404 avg10=-34.249 WP=2 wins=86.44% unsafe=23 timeout=1 updates=19088 elapsed=1748.7 ETA=35.7s 
+SAC 19668/20000 ep=178 len=121 return=0.166 avg10=-29.230 WP=4 wins=86.52% unsafe=23 timeout=1 updates=19156 elapsed=1754.0 ETA=29.6s Success
+SAC 19700/20000 ep=179 len=32 return=2.717 avg10=-29.230 WP=1 wins=86.52% unsafe=23 timeout=1 updates=19188 elapsed=1756.4 ETA=26.7s 
+SAC 19742/20000 ep=179 len=74 return=7.374 avg10=-23.436 WP=4 wins=86.59% unsafe=23 timeout=1 updates=19230 elapsed=1759.8 ETA=23.0s Success
+SAC 19800/20000 ep=180 len=58 return=2.466 avg10=-23.436 WP=3 wins=86.59% unsafe=23 timeout=1 updates=19288 elapsed=1764.6 ETA=17.8s 
+SAC 19812/20000 ep=180 len=70 return=7.920 avg10=-13.851 WP=4 wins=86.67% unsafe=23 timeout=1 updates=19300 elapsed=1765.5 ETA=16.8s Success
+SAC 19888/20000 ep=181 len=76 return=6.837 avg10=-8.884 WP=4 wins=86.74% unsafe=23 timeout=1 updates=19376 elapsed=1771.7 ETA=10.0s Success
+SAC 19900/20000 ep=182 len=12 return=2.158 avg10=-8.884 WP=0 wins=86.74% unsafe=23 timeout=1 updates=19388 elapsed=1772.5 ETA=8.9s 
+SAC 19957/20000 ep=182 len=69 return=7.824 avg10=-3.036 WP=4 wins=86.81% unsafe=23 timeout=1 updates=19445 elapsed=1776.8 ETA=3.8s Success
+SAC 20000/20000 ep=183 len=43 return=2.797 avg10=-3.036 WP=2 wins=86.81% unsafe=23 timeout=1 updates=19488 elapsed=1780.0 ETA=0.0s 
+Saved results/checkpoints/SAC_20000.mat
+COMPLETE SAC measured environment steps = 20000 | learning calls 19488 | complete episodes 182 | budget-cut steps 43 | elapsed 1781.189 s

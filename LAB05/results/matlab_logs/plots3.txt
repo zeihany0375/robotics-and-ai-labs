@@ -1,0 +1,18 @@
+[Warning: Vectorized content might take a long time to create, or it might contain unexpected results. Set 'ContentType' to 'image' for better performance. <a
+href="matlab:warning('off', 'MATLAB:print:ContentTypeImageSuggested')">Click here</a> to not see this message again.] 
+[Warning: Vectorized content might take a long time to create, or it might contain unexpected results. Set 'ContentType' to 'image' for better performance. <a
+href="matlab:warning('off', 'MATLAB:print:ContentTypeImageSuggested')">Click here</a> to not see this message again.] 
+[Warning: Vectorized content might take a long time to create, or it might contain unexpected results. Set 'ContentType' to 'image' for better performance. <a
+href="matlab:warning('off', 'MATLAB:print:ContentTypeImageSuggested')">Click here</a> to not see this message again.] 
+    "Untrained episode"          "TD3"        "SAC"    
+    "Termination"                "Timeout"    "Timeout"
+    "Duration (s)"               "30.000"     "30.000" 
+    "Waypoints held"             "0.000"      "0.000"  
+    "Return"                     "-96.614"    "-95.677"
+    "Start error (cm)"           "9.433"      "9.433"  
+    "Minimum error (cm)"         "6.997"      "5.801"  
+    "Final error (cm)"           "7.060"      "11.524" 
+    "Path length (cm)"           "44.291"     "249.730"
+    "Net movement (cm)"          "4.551"      "17.751" 
+    "Clipped action elements"    "0.000"      "0.000"  
+

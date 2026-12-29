@@ -1,0 +1,48 @@
+           Source                  Destination      
+    _____________________    _______________________
+
+    {'observation'      }    {'observation_scale'  }
+    {'observation_scale'}    {'actor_fc1'          }
+    {'actor_fc1'        }    {'actor_relu1'        }
+    {'actor_relu1'      }    {'actor_fc2'          }
+    {'actor_fc2'        }    {'actor_relu2'        }
+    {'actor_relu2'      }    {'actor_output'       }
+    {'actor_output'     }    {'bounded_action'     }
+    {'bounded_action'   }    {'policy_action_scale'}
+
+           Source                 Destination     
+    _____________________    _____________________
+
+    {'observation'      }    {'observation_scale'}
+    {'observation_scale'}    {'state_action/in1' }
+    {'action'           }    {'state_action/in2' }
+    {'state_action'     }    {'critic_fc1'       }
+    {'critic_fc1'       }    {'critic_relu1'     }
+    {'critic_relu1'     }    {'critic_fc2'       }
+    {'critic_fc2'       }    {'critic_relu2'     }
+    {'critic_relu2'     }    {'q_value'          }
+
+         Source             Destination   
+    _________________    _________________
+
+    {'observation'  }    {'features'     }
+    {'features'     }    {'actor_fc1'    }
+    {'actor_fc1'    }    {'actor_relu1'  }
+    {'actor_relu1'  }    {'actor_fc2'    }
+    {'actor_fc2'    }    {'actor_common' }
+    {'actor_common' }    {'action_mean'  }
+    {'actor_common' }    {'action_std_fc'}
+    {'action_std_fc'}    {'action_std'   }
+
+         Source             Destination     
+    ________________    ____________________
+
+    {'observation' }    {'features'        }
+    {'features'    }    {'state_action/in1'}
+    {'action'      }    {'state_action/in2'}
+    {'state_action'}    {'critic_fc1'      }
+    {'critic_fc1'  }    {'critic_relu1'    }
+    {'critic_relu1'}    {'critic_fc2'      }
+    {'critic_fc2'  }    {'critic_relu2'    }
+    {'critic_relu2'}    {'q_value'         }
+

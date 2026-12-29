@@ -1,0 +1,12 @@
+Training measure,TD3,SAC
+Environment steps,20000,20000
+Update calls,19488,19488
+Complete episodes,33,182
+Budget cut (steps),401,43
+Successes,0,158
+Safety / timeout,2 / 31,23 / 1
+Mean return,-37.817,-2.117
+Mean length,593.909,109.654
+Mean final error (cm),7.497,5.719
+Mean WP held,0.242,3.753
+Training time (s),1141.551,1781.189

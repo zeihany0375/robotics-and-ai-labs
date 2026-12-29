@@ -1,0 +1,52 @@
+    Agent    Through    FractionInTolerance    Mean_cm    PeakDwell    Entries    Clips    MeanAbs_rad    MaxAbs_rad
+    _____    _______    ___________________    _______    _________    _______    _____    ___________    __________
+
+    "TD3"      5000            0.032           10.848         9           29        0       0.0014198     0.0059908 
+    "TD3"     10000           0.4076           2.3627         6          817        0       0.0014053     0.0055376 
+    "TD3"     15000           0.4872           2.0833         6          902        0       0.0015096     0.0055503 
+    "TD3"     20000           0.5816           3.4561         8          806        0       0.0018168      0.005601 
+
+TD3 first 4 completed returns, last 4 completed returns
+    Episode    EndStep    Length    Return      Error      Waypoints         Reason          PerStep     Success    Timeout    Safety
+    _______    _______    ______    _______    ________    _________    ________________    _________    _______    _______    ______
+
+       1          600      600      -82.129    0.041422        0        "Timeout"            -0.13688     false      true      false 
+       2         1200      600       -75.75     0.46841        0        "Timeout"            -0.12625     false      true      false 
+       3         1800      600       -81.29     0.49273        0        "Timeout"            -0.13548     false      true      false 
+       4         2400      600      -60.884    0.095372        3        "Timeout"            -0.10147     false      true      false 
+      30        17899      600      -23.037    0.017587        0        "Timeout"           -0.038396     false      true      false 
+      31        18499      600      -23.456    0.019859        0        "Timeout"           -0.039093     false      true      false 
+      32        19099      600      -22.762    0.021355        0        "Timeout"           -0.037937     false      true      false 
+      33        19599      500      -74.566     0.44647        0        "Self-collision"     -0.14913     false      false     true  
+
+25.2.0.3360999 (R2025b) Update 7
+Z:\matlab
+PCWIN64
+       Name: 'Reinforcement Learning Toolbox'
+    Version: '25.2'
+    Release: '(R2025b)'
+       Date: '28-Jul-2025'
+
+       Name: 'Robotics System Toolbox'
+    Version: '25.2'
+    Release: '(R2025b)'
+       Date: '28-Jul-2025'
+
+       Name: 'Deep Learning Toolbox'
+    Version: '25.2'
+    Release: '(R2025b)'
+       Date: '28-Jul-2025'
+
+       Name: 'Parallel Computing Toolbox'
+    Version: '25.2'
+    Release: '(R2025b)'
+       Date: '28-Jul-2025'
+
+License test MATLAB 1
+{Error using license
+Feature name must be less than 28 characters.
+
+Error in systemLab (line 7)
+ fprintf('License test %s %d\n',x,license('test',char(x)))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^
+} 

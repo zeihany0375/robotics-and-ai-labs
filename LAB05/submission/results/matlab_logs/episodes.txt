@@ -1,0 +1,15 @@
+results/task3/TD3 TD3 600 steps, Timeout, 0 WP, return -96.61439 error 0.07060m, 10.27s wall
+results/task3/SAC SAC 600 steps, Timeout, 0 WP, return -95.67671 error 0.11524m, 11.89s wall
+[Warning: 'NumWarmStartSteps' must be greater than or equal to 'MiniBatchSize'. Setting 'NumWarmStartSteps' to 128.] 
+[> In rl.internal.option.HasNumWarmStartSteps.checkWarmStartStepsAgainstMiniBatchSize (line 25)
+In rl.option/rlTD3AgentOptions/setNumWarmStartSteps_ (line 130)
+In rl.internal.option/HasNumWarmStartSteps/set.NumWarmStartSteps (line 12)
+In makeAgent (line 10)
+In smoke (line 4)] 
+{Error using assert
+Assertion failed.
+
+Error in smoke (line 17)
+ assert(a.ExperienceBuffer.Length==40 && norm(params(a)-w)>0)
+ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

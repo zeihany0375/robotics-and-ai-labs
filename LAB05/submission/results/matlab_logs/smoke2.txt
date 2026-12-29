@@ -1,0 +1,8 @@
+TD3 disposable reload next update diff 0.012538, total change 0.49405187
+{Error using assert
+Assertion failed.
+
+Error in smoke (line 22)
+ assert(norm(params(a)-params(l.a))<1e-4)
+ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
